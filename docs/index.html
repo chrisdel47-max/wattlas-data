@@ -64,6 +64,9 @@
   .cta{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--blue-d);font-weight:800;
        padding:15px 24px;border-radius:14px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.18)}
   .trust{margin-top:16px;font-size:14px;opacity:.9}
+  .ios{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:14px;padding:14px 16px;margin:0;max-width:44ch;font-size:16px}
+  .ios[hidden],.cta[hidden]{display:none}
+  .exemple{display:block;margin-top:10px;font-size:14px;opacity:.85}
   .phone{justify-self:center;width:min(300px,100%);border-radius:30px;padding:9px;background:rgba(255,255,255,.18);
          border:1px solid rgba(255,255,255,.35);box-shadow:0 30px 60px rgba(10,20,60,.35)}
   .phone img{display:block;width:100%;height:auto;border-radius:22px}
@@ -142,12 +145,13 @@
     </div>
     <div class="hgrid">
       <div>
-        <h1>Ce trajet va vous coûter combien, vraiment ?</h1>
-        <p class="lede">Wattlas planifie vos trajets en voiture électrique et vous donne la facture complète avant de partir : les recharges <b>et</b> le péage, au centime. Même sans réseau.</p>
-        <a class="cta" id="play" href="https://play.google.com/store/apps/details?id=fr.wattlas&amp;referrer=utm_source%3Dwattlas.fr%26utm_medium%3Dsite">▶ Télécharger sur Google Play</a>
-        <p class="trust">Gratuit · sans compte · sans publicité · Android · France</p>
+        <h1 id="titre">Ce trajet va vous coûter combien, vraiment ?</h1>
+        <p class="lede" id="accroche">Wattlas planifie vos trajets en voiture électrique et vous donne la facture complète avant de partir : les recharges <b>et</b> le péage, au centime. Même sans réseau.</p>
+        <a class="cta play" id="play" href="https://play.google.com/store/apps/details?id=fr.wattlas&amp;referrer=utm_source%3Dwattlas.fr%26utm_medium%3Dsite">▶ Télécharger sur Google Play</a>
+        <p class="ios" hidden><b>Wattlas existe pour l'instant sur Android uniquement.</b> Pas encore sur iPhone : vous pouvez tout de même lire comment il calcule, plus bas.</p>
+        <p class="trust"><b>Pour Android</b> · gratuit · sans compte · sans publicité · France</p>
       </div>
-      <div class="phone"><img src="capture-itineraires.jpg" width="540" height="960" alt="Écran de Wattlas : itinéraires comparés du Lot-et-Garonne à Dijon — autoroute 7 h 48 pour 95,77 €, mix autoroute 8 h 02 pour 73,94 €, péage et recharge détaillés."></div>
+      <div class="phone"><img src="capture-itineraires-v06.jpg" width="540" height="1200" alt="Écran de Wattlas : itinéraires comparés vers Marseille — autoroute 6 h 41 pour 94,70 €, mix autoroute 6 h 44 pour 86,30 €, péage et recharge détaillés, pause déjeuner comprise."></div>
     </div>
   </div>
 </header>
@@ -226,7 +230,8 @@
   <div class="in">
     <div class="dl">
       <div><h2>Partez avec la facture en poche</h2><p>Gratuit, sans compte, sans publicité, sans achat intégré. L'appli ne vend rien et n'appartient à aucun réseau de recharge. Un calcul vous paraît faux ? Écrivez à <a href="mailto:contact@wattlas.fr" style="color:#fff">contact@wattlas.fr</a>.</p></div>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=fr.wattlas&amp;referrer=utm_source%3Dwattlas.fr%26utm_medium%3Dsite%26utm_content%3Dbas-accueil">▶ Google Play</a>
+      <a class="cta play" href="https://play.google.com/store/apps/details?id=fr.wattlas&amp;referrer=utm_source%3Dwattlas.fr%26utm_medium%3Dsite%26utm_content%3Dbas-accueil">▶ Google Play</a>
+      <p class="ios" hidden><b>Android uniquement pour l'instant.</b> Pas encore de version iPhone.</p>
     </div>
   </div>
 </section>
@@ -266,6 +271,44 @@
 // d'un lien direct. Rien n'est stocké, rien n'est envoyé à un tiers :
 // l'étiquette voyage dans l'URL du Play Store, et nulle part ailleurs.
 (function () {
+  var q = new URLSearchParams(location.search);
+  // Nom de campagne lu dans le lien de la pub, réduit à des caractères sûrs.
+  var camp = (q.get('utm_campaign') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
+  var srcParam = (q.get('utm_source') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 30);
+
+  // ① LA PAGE REPREND LA PROMESSE DE LA PUB (03/12/2026). Le visiteur venu
+  // d'une pub doit retrouver, en arrivant, ce qu'on lui a montré.
+  // Chiffres : calcul Wattlas du 31/10 (page ID.4), Paris → Marseille.
+  var accroches = {
+    noel: {
+      titre: "Noël à Marseille en électrique : 155 € ou 61 € ?",
+      texte: "Par l'autoroute, 155 € de recharge et de péage. Par les nationales, 61 €, pour 2 h 30 de route en plus. " +
+             "Wattlas fait ce calcul pour <b>votre</b> trajet, avant de partir. Même sans réseau." +
+             "<span class=\"exemple\">Exemple : Paris → Marseille en VW ID.4, par 0 °C.</span>"
+    }
+  };
+  for (var cle in accroches) {
+    if (camp.indexOf(cle) === 0) {
+      document.getElementById('titre').textContent = accroches[cle].titre;
+      document.getElementById('accroche').innerHTML = accroches[cle].texte;
+      break;
+    }
+  }
+
+  // ② IPHONE : l'appli n'existe que sur Android. On le dit tout de suite au
+  // lieu d'envoyer vers un Play Store qu'il ne peut pas ouvrir.
+  // (?appareil=iphone sert à vérifier l'affichage depuis un ordinateur.)
+  var ua = navigator.userAgent || '';
+  var iphone = /iPhone|iPad|iPod/i.test(ua) ||
+               (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ||
+               q.get('appareil') === 'iphone';
+  if (iphone) {
+    var boutons = document.querySelectorAll('a.play');
+    for (var b = 0; b < boutons.length; b++) boutons[b].hidden = true;
+    var notes = document.querySelectorAll('.ios');
+    for (var n = 0; n < notes.length; n++) notes[n].hidden = false;
+  }
+
   var a = document.getElementById('play');
   if (!a) return;
   var sources = [
@@ -280,7 +323,14 @@
   for (var i = 0; i < sources.length; i++) {
     if (sources[i][1].test(ref)) { from = sources[i][0]; break; }
   }
+  // ③ Le navigateur interne de Facebook vide souvent le referrer : le lien de
+  // la pub, lui, dit d'où l'on vient (utm_source) et quelle campagne.
+  if (from === 'direct' && srcParam) from = srcParam;
   a.href = a.href + '%26utm_content%3D' + from;
+  if (camp) {
+    var tous = document.querySelectorAll('a.play');
+    for (var t = 0; t < tous.length; t++) tous[t].href = tous[t].href + '%26utm_campaign%3D' + camp;
+  }
 })();
 </script>
 </body>

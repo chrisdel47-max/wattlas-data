@@ -1,5 +1,5 @@
 {
-  "generated": "2026-08-06",
+  "generated": "2026-12-17",
   "source": "Catalogue Wattlas des VE vendus en France — capacités UTILES (nettes) et pics de charge DC d'après les fiches constructeur, consommation de référence dérivée du WLTP (× 0,89) pour correspondre à C_base du modèle d'énergie : plat, 90 km/h, temps doux. « masse » = masse à vide en ordre de marche (norme UE, conducteur de 75 kg inclus), arrondie à 10 kg ; l'appli y ajoute une charge utile forfaitaire. Elle ne sert qu'au relief : ce qu'une montée coûte et ce qu'une descente rend. Valeurs INDICATIVES, toutes modifiables par l'utilisateur, et affinées ensuite par la calibration sur trajets réels. Mise à jour : éditer ce fichier dans wattlas-data, git push — sans republier l'appli.",
   "vehicles": [
     {
@@ -833,6 +833,30 @@
       "kwh": 78.0,
       "base": 16.5,
       "peak": 200,
+      "masse": 2100
+    },
+    {
+      "brand": "Xpeng",
+      "model": "G6 Standard Range",
+      "kwh": 66.0,
+      "base": 15.4,
+      "peak": 382,
+      "masse": 1990
+    },
+    {
+      "brand": "Xpeng",
+      "model": "G6 Long Range",
+      "kwh": 80.0,
+      "base": 15.6,
+      "peak": 400,
+      "masse": 2000
+    },
+    {
+      "brand": "Xpeng",
+      "model": "G6 AWD Performance",
+      "kwh": 80.0,
+      "base": 16.4,
+      "peak": 400,
       "masse": 2100
     }
   ]

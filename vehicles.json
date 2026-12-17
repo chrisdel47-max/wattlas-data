@@ -3,12 +3,52 @@
   "source": "Catalogue Wattlas des VE vendus en France — capacités UTILES (nettes) et pics de charge DC d'après les fiches constructeur, consommation de référence dérivée du WLTP (× 0,89) pour correspondre à C_base du modèle d'énergie : plat, 90 km/h, temps doux. « masse » = masse à vide en ordre de marche (norme UE, conducteur de 75 kg inclus), arrondie à 10 kg ; l'appli y ajoute une charge utile forfaitaire. Elle ne sert qu'au relief : ce qu'une montée coûte et ce qu'une descente rend. Valeurs INDICATIVES, toutes modifiables par l'utilisateur, et affinées ensuite par la calibration sur trajets réels. Mise à jour : éditer ce fichier dans wattlas-data, git push — sans republier l'appli.",
   "vehicles": [
     {
+      "brand": "Alfa Romeo",
+      "model": "Junior Elettrica",
+      "kwh": 51.0,
+      "base": 13.3,
+      "peak": 100,
+      "masse": 1620
+    },
+    {
       "brand": "Alpine",
       "model": "A290",
       "kwh": 52.0,
       "base": 14.0,
       "peak": 100,
       "masse": 1480
+    },
+    {
+      "brand": "Audi",
+      "model": "A6 e-tron",
+      "kwh": 94.9,
+      "base": 13.3,
+      "peak": 270,
+      "masse": 2270
+    },
+    {
+      "brand": "Audi",
+      "model": "e-tron 55 (2019-2022)",
+      "kwh": 86.5,
+      "base": 20.5,
+      "peak": 150,
+      "masse": 2560
+    },
+    {
+      "brand": "Audi",
+      "model": "e-tron GT",
+      "kwh": 97.0,
+      "base": 18.2,
+      "peak": 320,
+      "masse": 2410
+    },
+    {
+      "brand": "Audi",
+      "model": "Q4 35 e-tron",
+      "kwh": 52.0,
+      "base": 15.1,
+      "peak": 100,
+      "masse": 2000
     },
     {
       "brand": "Audi",
@@ -35,12 +75,52 @@
       "masse": 2350
     },
     {
+      "brand": "Audi",
+      "model": "Q8 e-tron 55",
+      "kwh": 106.0,
+      "base": 19.6,
+      "peak": 170,
+      "masse": 2660
+    },
+    {
+      "brand": "BMW",
+      "model": "i3 120 Ah",
+      "kwh": 37.9,
+      "base": 14.1,
+      "peak": 50,
+      "masse": 1420
+    },
+    {
       "brand": "BMW",
       "model": "i4 eDrive40",
       "kwh": 80.7,
       "base": 15.7,
       "peak": 205,
       "masse": 2130
+    },
+    {
+      "brand": "BMW",
+      "model": "i5 eDrive40",
+      "kwh": 81.2,
+      "base": 14.7,
+      "peak": 205,
+      "masse": 2280
+    },
+    {
+      "brand": "BMW",
+      "model": "i7 xDrive60",
+      "kwh": 101.7,
+      "base": 17.4,
+      "peak": 195,
+      "masse": 2720
+    },
+    {
+      "brand": "BMW",
+      "model": "iX xDrive45",
+      "kwh": 94.8,
+      "base": 16.5,
+      "peak": 175,
+      "masse": 2520
     },
     {
       "brand": "BMW",
@@ -52,11 +132,43 @@
     },
     {
       "brand": "BMW",
+      "model": "iX2 eDrive20",
+      "kwh": 64.8,
+      "base": 13.3,
+      "peak": 130,
+      "masse": 2020
+    },
+    {
+      "brand": "BMW",
       "model": "iX3",
       "kwh": 74.0,
       "base": 17.0,
       "peak": 150,
       "masse": 2260
+    },
+    {
+      "brand": "BMW",
+      "model": "iX3 50 xDrive (2025+)",
+      "kwh": 108.7,
+      "base": 14.2,
+      "peak": 400,
+      "masse": 2360
+    },
+    {
+      "brand": "BYD",
+      "model": "Atto 2 45 kWh",
+      "kwh": 45.1,
+      "base": 13.7,
+      "peak": 65,
+      "masse": 1520
+    },
+    {
+      "brand": "BYD",
+      "model": "Atto 2 65 kWh",
+      "kwh": 64.8,
+      "base": 14.7,
+      "peak": 155,
+      "masse": 1800
     },
     {
       "brand": "BYD",
@@ -76,11 +188,51 @@
     },
     {
       "brand": "BYD",
+      "model": "Dolphin Surf 43 kWh",
+      "kwh": 43.2,
+      "base": 13.5,
+      "peak": 85,
+      "masse": 1440
+    },
+    {
+      "brand": "BYD",
       "model": "Seal AWD",
       "kwh": 82.5,
       "base": 16.4,
       "peak": 150,
       "masse": 2190
+    },
+    {
+      "brand": "BYD",
+      "model": "Seal RWD",
+      "kwh": 82.5,
+      "base": 14.8,
+      "peak": 150,
+      "masse": 2130
+    },
+    {
+      "brand": "BYD",
+      "model": "Seal U",
+      "kwh": 71.8,
+      "base": 16.8,
+      "peak": 115,
+      "masse": 2100
+    },
+    {
+      "brand": "BYD",
+      "model": "Sealion 7 RWD",
+      "kwh": 82.5,
+      "base": 16.5,
+      "peak": 150,
+      "masse": 2300
+    },
+    {
+      "brand": "Citroën",
+      "model": "ë-Berlingo 50 kWh",
+      "kwh": 46.3,
+      "base": 18.7,
+      "peak": 100,
+      "masse": 1850
     },
     {
       "brand": "Citroën",
@@ -89,6 +241,22 @@
       "base": 15.0,
       "peak": 100,
       "masse": 1450
+    },
+    {
+      "brand": "Citroën",
+      "model": "ë-C3 Aircross 44 kWh",
+      "kwh": 44.0,
+      "base": 15.1,
+      "peak": 100,
+      "masse": 1640
+    },
+    {
+      "brand": "Citroën",
+      "model": "ë-C3 Aircross 54 kWh",
+      "kwh": 51.0,
+      "base": 14.7,
+      "peak": 100,
+      "masse": 1700
     },
     {
       "brand": "Citroën",
@@ -123,6 +291,22 @@
       "masse": 1640
     },
     {
+      "brand": "Citroën",
+      "model": "ë-C5 Aircross 73 kWh",
+      "kwh": 73.0,
+      "base": 14.2,
+      "peak": 160,
+      "masse": 2050
+    },
+    {
+      "brand": "Citroën",
+      "model": "ë-C5 Aircross 97 kWh",
+      "kwh": 97.0,
+      "base": 14.2,
+      "peak": 160,
+      "masse": 2200
+    },
+    {
       "brand": "Cupra",
       "model": "Born 58 kWh",
       "kwh": 58.0,
@@ -139,6 +323,30 @@
       "masse": 1900
     },
     {
+      "brand": "Cupra",
+      "model": "Born VZ 79 kWh",
+      "kwh": 79.0,
+      "base": 14.5,
+      "peak": 185,
+      "masse": 2020
+    },
+    {
+      "brand": "Cupra",
+      "model": "Tavascan Endurance",
+      "kwh": 77.0,
+      "base": 14.2,
+      "peak": 135,
+      "masse": 2160
+    },
+    {
+      "brand": "Cupra",
+      "model": "Tavascan VZ",
+      "kwh": 77.0,
+      "base": 15.6,
+      "peak": 135,
+      "masse": 2260
+    },
+    {
       "brand": "Dacia",
       "model": "Spring",
       "kwh": 26.8,
@@ -147,12 +355,68 @@
       "masse": 990
     },
     {
+      "brand": "DS",
+      "model": "DS 3 Crossback E-Tense 50 kWh",
+      "kwh": 46.3,
+      "base": 15.5,
+      "peak": 100,
+      "masse": 1600
+    },
+    {
+      "brand": "DS",
+      "model": "DS 3 E-Tense 54 kWh",
+      "kwh": 51.0,
+      "base": 13.8,
+      "peak": 100,
+      "masse": 1600
+    },
+    {
+      "brand": "DS",
+      "model": "N°4 E-Tense",
+      "kwh": 58.3,
+      "base": 13.5,
+      "peak": 100,
+      "masse": 1800
+    },
+    {
+      "brand": "Fiat",
+      "model": "500e 24 kWh",
+      "kwh": 21.3,
+      "base": 11.6,
+      "peak": 50,
+      "masse": 1360
+    },
+    {
       "brand": "Fiat",
       "model": "500e 42 kWh",
       "kwh": 37.3,
       "base": 13.4,
       "peak": 85,
       "masse": 1370
+    },
+    {
+      "brand": "Fiat",
+      "model": "600e",
+      "kwh": 51.0,
+      "base": 13.4,
+      "peak": 100,
+      "masse": 1600
+    },
+    {
+      "brand": "Fiat",
+      "model": "Grande Panda électrique",
+      "kwh": 43.8,
+      "base": 15.0,
+      "peak": 100,
+      "masse": 1590
+    },
+    {
+      "brand": "Ford",
+      "model": "Capri ER RWD",
+      "kwh": 77.0,
+      "base": 13.8,
+      "peak": 135,
+      "masse": 2180
     },
     {
       "brand": "Ford",
@@ -164,11 +428,11 @@
     },
     {
       "brand": "Ford",
-      "model": "Puma Gen-E",
-      "kwh": 43.6,
-      "base": 13.5,
-      "peak": 100,
-      "masse": 1563
+      "model": "Explorer EV SR",
+      "kwh": 52.0,
+      "base": 13.9,
+      "peak": 145,
+      "masse": 2000
     },
     {
       "brand": "Ford",
@@ -179,12 +443,60 @@
       "masse": 2200
     },
     {
+      "brand": "Ford",
+      "model": "Mustang Mach-E SR",
+      "kwh": 72.6,
+      "base": 15.5,
+      "peak": 115,
+      "masse": 2080
+    },
+    {
+      "brand": "Ford",
+      "model": "Puma Gen-E",
+      "kwh": 43.6,
+      "base": 13.5,
+      "peak": 100,
+      "masse": 1563
+    },
+    {
+      "brand": "Honda",
+      "model": "e",
+      "kwh": 28.5,
+      "base": 15.6,
+      "peak": 56,
+      "masse": 1590
+    },
+    {
       "brand": "Honda",
       "model": "e:Ny1",
       "kwh": 61.9,
       "base": 16.4,
       "peak": 78,
       "masse": 1750
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Inster 49 kWh",
+      "kwh": 46.0,
+      "base": 13.4,
+      "peak": 85,
+      "masse": 1400
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Ioniq 28 kWh",
+      "kwh": 28.0,
+      "base": 12.9,
+      "peak": 70,
+      "masse": 1500
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Ioniq 38 kWh",
+      "kwh": 38.3,
+      "base": 12.3,
+      "peak": 44,
+      "masse": 1600
     },
     {
       "brand": "Hyundai",
@@ -204,6 +516,14 @@
     },
     {
       "brand": "Hyundai",
+      "model": "Ioniq 5 84 kWh",
+      "kwh": 80.0,
+      "base": 14.7,
+      "peak": 260,
+      "masse": 2080
+    },
+    {
+      "brand": "Hyundai",
       "model": "Ioniq 6 77 kWh",
       "kwh": 77.4,
       "base": 13.9,
@@ -212,11 +532,27 @@
     },
     {
       "brand": "Hyundai",
-      "model": "Kona 65 kWh (2023+)",
-      "kwh": 65.4,
-      "base": 13.8,
-      "peak": 105,
-      "masse": 1770
+      "model": "Ioniq 6 84 kWh",
+      "kwh": 80.0,
+      "base": 12.7,
+      "peak": 263,
+      "masse": 2000
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Ioniq 9",
+      "kwh": 106.0,
+      "base": 18.3,
+      "peak": 240,
+      "masse": 2730
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Kona 39 kWh (2018-2023)",
+      "kwh": 39.2,
+      "base": 12.8,
+      "peak": 44,
+      "masse": 1540
     },
     {
       "brand": "Hyundai",
@@ -236,11 +572,11 @@
     },
     {
       "brand": "Hyundai",
-      "model": "Kona 39 kWh (2018-2023)",
-      "kwh": 39.2,
-      "base": 12.8,
-      "peak": 44,
-      "masse": 1540
+      "model": "Kona 65 kWh (2023+)",
+      "kwh": 65.4,
+      "base": 13.8,
+      "peak": 105,
+      "masse": 1770
     },
     {
       "brand": "Jeep",
@@ -249,6 +585,22 @@
       "base": 14.6,
       "peak": 100,
       "masse": 1540
+    },
+    {
+      "brand": "Jeep",
+      "model": "Compass Electric",
+      "kwh": 71.0,
+      "base": 15.6,
+      "peak": 160,
+      "masse": 2200
+    },
+    {
+      "brand": "Kia",
+      "model": "e-Soul 64 kWh",
+      "kwh": 64.0,
+      "base": 14.0,
+      "peak": 77,
+      "masse": 1760
     },
     {
       "brand": "Kia",
@@ -260,6 +612,14 @@
     },
     {
       "brand": "Kia",
+      "model": "EV3 58 kWh",
+      "kwh": 55.0,
+      "base": 13.3,
+      "peak": 101,
+      "masse": 1840
+    },
+    {
+      "brand": "Kia",
       "model": "EV3 81 kWh",
       "kwh": 81.4,
       "base": 14.8,
@@ -268,11 +628,35 @@
     },
     {
       "brand": "Kia",
+      "model": "EV4 81 kWh",
+      "kwh": 78.0,
+      "base": 12.9,
+      "peak": 128,
+      "masse": 1900
+    },
+    {
+      "brand": "Kia",
+      "model": "EV5 81 kWh",
+      "kwh": 78.0,
+      "base": 15.1,
+      "peak": 140,
+      "masse": 2030
+    },
+    {
+      "brand": "Kia",
       "model": "EV6 77 kWh",
       "kwh": 77.4,
       "base": 15.8,
       "peak": 233,
       "masse": 1990
+    },
+    {
+      "brand": "Kia",
+      "model": "EV6 84 kWh",
+      "kwh": 80.0,
+      "base": 14.7,
+      "peak": 258,
+      "masse": 2060
     },
     {
       "brand": "Kia",
@@ -291,6 +675,22 @@
       "masse": 1740
     },
     {
+      "brand": "Lancia",
+      "model": "Ypsilon",
+      "kwh": 51.0,
+      "base": 12.9,
+      "peak": 100,
+      "masse": 1600
+    },
+    {
+      "brand": "Leapmotor",
+      "model": "B10",
+      "kwh": 65.0,
+      "base": 15.4,
+      "peak": 168,
+      "masse": 1840
+    },
+    {
       "brand": "Leapmotor",
       "model": "C10",
       "kwh": 69.9,
@@ -307,6 +707,104 @@
       "masse": 1190
     },
     {
+      "brand": "Lexus",
+      "model": "RZ 450e",
+      "kwh": 64.0,
+      "base": 15.6,
+      "peak": 150,
+      "masse": 2110
+    },
+    {
+      "brand": "Lexus",
+      "model": "UX 300e",
+      "kwh": 64.0,
+      "base": 14.9,
+      "peak": 50,
+      "masse": 1860
+    },
+    {
+      "brand": "Mazda",
+      "model": "6e",
+      "kwh": 68.8,
+      "base": 16.0,
+      "peak": 200,
+      "masse": 1900
+    },
+    {
+      "brand": "Mazda",
+      "model": "6e Long Range",
+      "kwh": 80.0,
+      "base": 16.5,
+      "peak": 90,
+      "masse": 2000
+    },
+    {
+      "brand": "Mazda",
+      "model": "MX-30",
+      "kwh": 30.0,
+      "base": 15.5,
+      "peak": 36,
+      "masse": 1720
+    },
+    {
+      "brand": "Mercedes",
+      "model": "CLA 250+ électrique",
+      "kwh": 85.0,
+      "base": 10.9,
+      "peak": 320,
+      "masse": 2060
+    },
+    {
+      "brand": "Mercedes",
+      "model": "EQA 250",
+      "kwh": 66.5,
+      "base": 15.7,
+      "peak": 100,
+      "alias": "Mercedes-Benz",
+      "masse": 2040
+    },
+    {
+      "brand": "Mercedes",
+      "model": "EQB 300",
+      "kwh": 66.5,
+      "base": 17.4,
+      "peak": 100,
+      "alias": "Mercedes-Benz",
+      "masse": 2180
+    },
+    {
+      "brand": "Mercedes",
+      "model": "EQE 350+",
+      "kwh": 89.0,
+      "base": 14.7,
+      "peak": 170,
+      "masse": 2360
+    },
+    {
+      "brand": "Mercedes",
+      "model": "EQE SUV 350+",
+      "kwh": 89.0,
+      "base": 16.6,
+      "peak": 170,
+      "masse": 2540
+    },
+    {
+      "brand": "Mercedes",
+      "model": "EQS 450+",
+      "kwh": 108.4,
+      "base": 15.0,
+      "peak": 200,
+      "masse": 2480
+    },
+    {
+      "brand": "Mercedes",
+      "model": "GLC 400 4MATIC électrique",
+      "kwh": 94.0,
+      "base": 14.6,
+      "peak": 330,
+      "masse": 2460
+    },
+    {
       "brand": "MG",
       "model": "Cyberster",
       "kwh": 74.4,
@@ -317,12 +815,20 @@
     },
     {
       "brand": "MG",
-      "model": "MG4 Urban 54 kWh",
-      "kwh": 52.8,
-      "base": 13.7,
-      "peak": 87,
+      "model": "IM5 Long Range 75 kWh",
+      "kwh": 73.5,
+      "base": 14.2,
+      "peak": 150,
+      "masse": 2180
+    },
+    {
+      "brand": "MG",
+      "model": "Marvel R",
+      "kwh": 70.0,
+      "base": 17.4,
+      "peak": 92,
       "alias": "Morris Garages",
-      "masse": 1520
+      "masse": 1930
     },
     {
       "brand": "MG",
@@ -353,6 +859,15 @@
     },
     {
       "brand": "MG",
+      "model": "MG4 Urban 54 kWh",
+      "kwh": 52.8,
+      "base": 13.7,
+      "peak": 87,
+      "alias": "Morris Garages",
+      "masse": 1520
+    },
+    {
+      "brand": "MG",
       "model": "MG4 XPower",
       "kwh": 61.7,
       "base": 15.7,
@@ -368,15 +883,6 @@
       "peak": 87,
       "alias": "Morris Garages",
       "masse": 1620
-    },
-    {
-      "brand": "MG",
-      "model": "Marvel R",
-      "kwh": 70.0,
-      "base": 17.4,
-      "peak": 92,
-      "alias": "Morris Garages",
-      "masse": 1930
     },
     {
       "brand": "MG",
@@ -415,46 +921,20 @@
       "masse": 1540
     },
     {
-      "brand": "Mazda",
-      "model": "6e",
-      "kwh": 68.8,
-      "base": 16.0,
-      "peak": 200,
-      "masse": 1900
+      "brand": "Mini",
+      "model": "Aceman SE",
+      "kwh": 49.2,
+      "base": 13.2,
+      "peak": 95,
+      "masse": 1780
     },
     {
-      "brand": "Mazda",
-      "model": "6e Long Range",
-      "kwh": 80.0,
-      "base": 16.5,
-      "peak": 90,
-      "masse": 2000
-    },
-    {
-      "brand": "Mazda",
-      "model": "MX-30",
-      "kwh": 30.0,
-      "base": 15.5,
-      "peak": 36,
-      "masse": 1720
-    },
-    {
-      "brand": "Mercedes",
-      "model": "EQA 250",
-      "kwh": 66.5,
-      "base": 15.7,
-      "peak": 100,
-      "alias": "Mercedes-Benz",
-      "masse": 2040
-    },
-    {
-      "brand": "Mercedes",
-      "model": "EQB 300",
-      "kwh": 66.5,
-      "base": 17.4,
-      "peak": 100,
-      "alias": "Mercedes-Benz",
-      "masse": 2180
+      "brand": "Mini",
+      "model": "Cooper E (2024+) 37 kWh",
+      "kwh": 36.6,
+      "base": 12.5,
+      "peak": 75,
+      "masse": 1620
     },
     {
       "brand": "Mini",
@@ -463,6 +943,30 @@
       "base": 13.8,
       "peak": 95,
       "masse": 1680
+    },
+    {
+      "brand": "Mini",
+      "model": "Cooper SE (2024+) 49 kWh",
+      "kwh": 49.2,
+      "base": 12.5,
+      "peak": 95,
+      "masse": 1680
+    },
+    {
+      "brand": "Mini",
+      "model": "Countryman E",
+      "kwh": 64.6,
+      "base": 14.7,
+      "peak": 130,
+      "masse": 2050
+    },
+    {
+      "brand": "Nissan",
+      "model": "Ariya 63 kWh",
+      "kwh": 63.0,
+      "base": 15.4,
+      "peak": 130,
+      "masse": 1920
     },
     {
       "brand": "Nissan",
@@ -474,11 +978,43 @@
     },
     {
       "brand": "Nissan",
+      "model": "Leaf 40 kWh",
+      "kwh": 39.0,
+      "base": 15.2,
+      "peak": 46,
+      "masse": 1580
+    },
+    {
+      "brand": "Nissan",
+      "model": "Leaf 75 kWh (2025+)",
+      "kwh": 75.1,
+      "base": 12.2,
+      "peak": 150,
+      "masse": 1950
+    },
+    {
+      "brand": "Nissan",
       "model": "Leaf e+ 62 kWh",
       "kwh": 59.0,
       "base": 16.0,
       "peak": 100,
       "masse": 1740
+    },
+    {
+      "brand": "Nissan",
+      "model": "Micra électrique 52 kWh",
+      "kwh": 52.0,
+      "base": 12.7,
+      "peak": 100,
+      "masse": 1530
+    },
+    {
+      "brand": "Opel",
+      "model": "Astra Electric 54 kWh",
+      "kwh": 51.0,
+      "base": 13.8,
+      "peak": 100,
+      "masse": 1680
     },
     {
       "brand": "Opel",
@@ -498,6 +1034,22 @@
     },
     {
       "brand": "Opel",
+      "model": "Frontera Electric 44 kWh",
+      "kwh": 43.0,
+      "base": 14.2,
+      "peak": 100,
+      "masse": 1570
+    },
+    {
+      "brand": "Opel",
+      "model": "Grandland Electric 73 kWh",
+      "kwh": 73.0,
+      "base": 15.4,
+      "peak": 160,
+      "masse": 2090
+    },
+    {
+      "brand": "Opel",
       "model": "Mokka Electric 54 kWh",
       "kwh": 51.0,
       "base": 15.3,
@@ -514,11 +1066,27 @@
     },
     {
       "brand": "Peugeot",
+      "model": "e-2008 50 kWh (2019-2023)",
+      "kwh": 46.3,
+      "base": 15.8,
+      "peak": 100,
+      "masse": 1620
+    },
+    {
+      "brand": "Peugeot",
       "model": "e-2008 54 kWh",
       "kwh": 51.0,
       "base": 15.1,
       "peak": 100,
       "masse": 1610
+    },
+    {
+      "brand": "Peugeot",
+      "model": "e-208 50 kWh (2019-2023)",
+      "kwh": 46.3,
+      "base": 14.2,
+      "peak": 100,
+      "masse": 1530
     },
     {
       "brand": "Peugeot",
@@ -538,11 +1106,27 @@
     },
     {
       "brand": "Peugeot",
+      "model": "e-3008 97 kWh",
+      "kwh": 96.9,
+      "base": 15.0,
+      "peak": 160,
+      "masse": 2180
+    },
+    {
+      "brand": "Peugeot",
       "model": "e-308",
       "kwh": 51.0,
       "base": 13.9,
       "peak": 100,
       "masse": 1690
+    },
+    {
+      "brand": "Peugeot",
+      "model": "e-408",
+      "kwh": 58.2,
+      "base": 13.9,
+      "peak": 120,
+      "masse": 1790
     },
     {
       "brand": "Peugeot",
@@ -553,12 +1137,76 @@
       "masse": 2250
     },
     {
+      "brand": "Peugeot",
+      "model": "e-5008 97 kWh",
+      "kwh": 96.9,
+      "base": 16.0,
+      "peak": 160,
+      "masse": 2260
+    },
+    {
+      "brand": "Peugeot",
+      "model": "e-Rifter 50 kWh",
+      "kwh": 46.3,
+      "base": 18.2,
+      "peak": 100,
+      "masse": 1760
+    },
+    {
       "brand": "Polestar",
       "model": "2 Long Range",
       "kwh": 78.0,
       "base": 15.6,
       "peak": 205,
       "masse": 2050
+    },
+    {
+      "brand": "Polestar",
+      "model": "2 Standard Range",
+      "kwh": 67.0,
+      "base": 13.3,
+      "peak": 135,
+      "masse": 2070
+    },
+    {
+      "brand": "Polestar",
+      "model": "3 Long Range Single Motor",
+      "kwh": 107.0,
+      "base": 16.0,
+      "peak": 250,
+      "masse": 2580
+    },
+    {
+      "brand": "Polestar",
+      "model": "4 Long Range Single Motor",
+      "kwh": 94.0,
+      "base": 15.0,
+      "peak": 200,
+      "masse": 2230
+    },
+    {
+      "brand": "Porsche",
+      "model": "Macan 4 électrique",
+      "kwh": 95.0,
+      "base": 16.5,
+      "peak": 270,
+      "masse": 2400
+    },
+    {
+      "brand": "Porsche",
+      "model": "Taycan (2024+)",
+      "kwh": 97.0,
+      "base": 15.6,
+      "peak": 320,
+      "masse": 2220
+    },
+    {
+      "brand": "Renault",
+      "model": "4 E-Tech 40 kWh",
+      "kwh": 40.0,
+      "base": 13.3,
+      "peak": 80,
+      "masse": 1420
     },
     {
       "brand": "Renault",
@@ -570,6 +1218,14 @@
     },
     {
       "brand": "Renault",
+      "model": "5 E-Tech 40 kWh",
+      "kwh": 40.0,
+      "base": 12.8,
+      "peak": 80,
+      "masse": 1350
+    },
+    {
+      "brand": "Renault",
       "model": "5 E-Tech 52 kWh",
       "kwh": 52.0,
       "base": 13.4,
@@ -578,11 +1234,35 @@
     },
     {
       "brand": "Renault",
+      "model": "Kangoo E-Tech 45 kWh",
+      "kwh": 45.0,
+      "base": 16.9,
+      "peak": 80,
+      "masse": 1950
+    },
+    {
+      "brand": "Renault",
+      "model": "Mégane E-Tech EV40",
+      "kwh": 40.0,
+      "base": 13.8,
+      "peak": 85,
+      "masse": 1640
+    },
+    {
+      "brand": "Renault",
       "model": "Mégane E-Tech EV60",
       "kwh": 60.0,
       "base": 14.6,
       "peak": 130,
       "masse": 1640
+    },
+    {
+      "brand": "Renault",
+      "model": "Scénic E-Tech 60 kWh",
+      "kwh": 60.0,
+      "base": 14.6,
+      "peak": 130,
+      "masse": 1840
     },
     {
       "brand": "Renault",
@@ -607,6 +1287,14 @@
       "base": 15.1,
       "peak": 46,
       "masse": 1500
+    },
+    {
+      "brand": "Skoda",
+      "model": "Citigo e iV",
+      "kwh": 32.3,
+      "base": 12.9,
+      "peak": 40,
+      "masse": 1340
     },
     {
       "brand": "Skoda",
@@ -641,6 +1329,14 @@
       "masse": 2130
     },
     {
+      "brand": "Skoda",
+      "model": "Enyaq 85x",
+      "kwh": 77.0,
+      "base": 15.6,
+      "peak": 175,
+      "masse": 2270
+    },
+    {
       "brand": "Smart",
       "model": "#1",
       "kwh": 62.0,
@@ -657,12 +1353,44 @@
       "masse": 1810
     },
     {
+      "brand": "Smart",
+      "model": "#5 Pro+",
+      "kwh": 94.0,
+      "base": 16.4,
+      "peak": 400,
+      "masse": 2340
+    },
+    {
+      "brand": "Subaru",
+      "model": "Solterra",
+      "kwh": 64.0,
+      "base": 15.7,
+      "peak": 100,
+      "masse": 2040
+    },
+    {
+      "brand": "Suzuki",
+      "model": "e Vitara 61 kWh",
+      "kwh": 59.8,
+      "base": 13.5,
+      "peak": 65,
+      "masse": 1870
+    },
+    {
       "brand": "Tesla",
       "model": "Model 3 Grande Aut.",
       "kwh": 75.0,
       "base": 13.5,
       "peak": 250,
       "masse": 1830
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model 3 Performance (2024+)",
+      "kwh": 78.1,
+      "base": 14.2,
+      "peak": 250,
+      "masse": 1910
     },
     {
       "brand": "Tesla",
@@ -698,11 +1426,27 @@
     },
     {
       "brand": "Tesla",
+      "model": "Model Y Performance (2025+)",
+      "kwh": 78.1,
+      "base": 14.7,
+      "peak": 250,
+      "masse": 2070
+    },
+    {
+      "brand": "Tesla",
       "model": "Model Y Propulsion",
       "kwh": 57.5,
       "base": 13.8,
       "peak": 170,
       "masse": 1910
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model Y Standard (2025+)",
+      "kwh": 60.0,
+      "base": 13.3,
+      "peak": 150,
+      "masse": 2000
     },
     {
       "brand": "Toyota",
@@ -713,6 +1457,46 @@
       "masse": 1970
     },
     {
+      "brand": "Toyota",
+      "model": "bZ4X 74 kWh (2025+)",
+      "kwh": 71.0,
+      "base": 13.2,
+      "peak": 150,
+      "masse": 2010
+    },
+    {
+      "brand": "Toyota",
+      "model": "C-HR+ 77 kWh",
+      "kwh": 72.0,
+      "base": 13.3,
+      "peak": 150,
+      "masse": 1950
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser 61 kWh",
+      "kwh": 59.8,
+      "base": 13.5,
+      "peak": 65,
+      "masse": 1870
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "e-Golf 35,8 kWh",
+      "kwh": 32.0,
+      "base": 14.1,
+      "peak": 40,
+      "masse": 1620
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "e-Up 32 kWh",
+      "kwh": 32.3,
+      "base": 12.9,
+      "peak": 40,
+      "masse": 1310
+    },
+    {
       "brand": "Volkswagen",
       "model": "ID. Buzz 77 kWh",
       "kwh": 77.0,
@@ -720,6 +1504,22 @@
       "peak": 170,
       "alias": "VW",
       "masse": 2470
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "ID. Buzz 86 kWh",
+      "kwh": 86.0,
+      "base": 18.2,
+      "peak": 200,
+      "masse": 2470
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "ID.3 GTX 79 kWh",
+      "kwh": 79.0,
+      "base": 14.5,
+      "peak": 185,
+      "masse": 1900
     },
     {
       "brand": "Volkswagen",
@@ -768,6 +1568,14 @@
     },
     {
       "brand": "Volkswagen",
+      "model": "ID.4 Pro 77 kWh (2024+)",
+      "kwh": 77.0,
+      "base": 14.7,
+      "peak": 175,
+      "masse": 2120
+    },
+    {
+      "brand": "Volkswagen",
       "model": "ID.4 Pure 52 kWh",
       "kwh": 52.0,
       "base": 16.1,
@@ -812,6 +1620,38 @@
       "masse": 2220
     },
     {
+      "brand": "Volkswagen",
+      "model": "ID.7 Tourer Pro 77 kWh",
+      "kwh": 77.0,
+      "base": 13.8,
+      "peak": 175,
+      "masse": 2190
+    },
+    {
+      "brand": "Volvo",
+      "model": "EC40 Single Motor ER",
+      "kwh": 79.0,
+      "base": 15.0,
+      "peak": 200,
+      "masse": 2140
+    },
+    {
+      "brand": "Volvo",
+      "model": "ES90 Single Motor",
+      "kwh": 88.0,
+      "base": 13.8,
+      "peak": 300,
+      "masse": 2330
+    },
+    {
+      "brand": "Volvo",
+      "model": "EX30 51 kWh",
+      "kwh": 49.0,
+      "base": 14.9,
+      "peak": 134,
+      "masse": 1850
+    },
+    {
       "brand": "Volvo",
       "model": "EX30 ER",
       "kwh": 64.0,
@@ -829,27 +1669,19 @@
     },
     {
       "brand": "Volvo",
+      "model": "EX90 Twin Motor",
+      "kwh": 104.0,
+      "base": 18.2,
+      "peak": 250,
+      "masse": 2820
+    },
+    {
+      "brand": "Volvo",
       "model": "XC40 Recharge ER",
       "kwh": 78.0,
       "base": 16.5,
       "peak": 200,
       "masse": 2100
-    },
-    {
-      "brand": "Xpeng",
-      "model": "G6 Standard Range",
-      "kwh": 66.0,
-      "base": 15.4,
-      "peak": 382,
-      "masse": 1990
-    },
-    {
-      "brand": "Xpeng",
-      "model": "G6 Long Range",
-      "kwh": 80.0,
-      "base": 15.6,
-      "peak": 400,
-      "masse": 2000
     },
     {
       "brand": "Xpeng",
@@ -861,19 +1693,19 @@
     },
     {
       "brand": "Xpeng",
-      "model": "G9 Standard Range",
-      "kwh": 75.0,
-      "base": 17.3,
-      "peak": 260,
-      "masse": 2260
+      "model": "G6 Long Range",
+      "kwh": 80.0,
+      "base": 15.6,
+      "peak": 400,
+      "masse": 2000
     },
     {
       "brand": "Xpeng",
-      "model": "G9 Long Range",
-      "kwh": 92.2,
-      "base": 18.4,
-      "peak": 300,
-      "masse": 2310
+      "model": "G6 Standard Range",
+      "kwh": 66.0,
+      "base": 15.4,
+      "peak": 382,
+      "masse": 1990
     },
     {
       "brand": "Xpeng",
@@ -885,11 +1717,19 @@
     },
     {
       "brand": "Xpeng",
-      "model": "P7+ Long Range",
-      "kwh": 73.0,
-      "base": 14.6,
-      "peak": 400,
-      "masse": 2060
+      "model": "G9 Long Range",
+      "kwh": 92.2,
+      "base": 18.4,
+      "peak": 300,
+      "masse": 2310
+    },
+    {
+      "brand": "Xpeng",
+      "model": "G9 Standard Range",
+      "kwh": 75.0,
+      "base": 17.3,
+      "peak": 260,
+      "masse": 2260
     },
     {
       "brand": "Xpeng",
@@ -898,6 +1738,14 @@
       "base": 15.6,
       "peak": 400,
       "masse": 2160
+    },
+    {
+      "brand": "Xpeng",
+      "model": "P7+ Long Range",
+      "kwh": 73.0,
+      "base": 14.6,
+      "peak": 400,
+      "masse": 2060
     }
   ]
 }

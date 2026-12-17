@@ -858,6 +858,46 @@
       "base": 16.4,
       "peak": 400,
       "masse": 2100
+    },
+    {
+      "brand": "Xpeng",
+      "model": "G9 Standard Range",
+      "kwh": 75.0,
+      "base": 17.3,
+      "peak": 260,
+      "masse": 2260
+    },
+    {
+      "brand": "Xpeng",
+      "model": "G9 Long Range",
+      "kwh": 92.2,
+      "base": 18.4,
+      "peak": 300,
+      "masse": 2310
+    },
+    {
+      "brand": "Xpeng",
+      "model": "G9 AWD Performance",
+      "kwh": 92.2,
+      "base": 19.0,
+      "peak": 300,
+      "masse": 2410
+    },
+    {
+      "brand": "Xpeng",
+      "model": "P7+ Long Range",
+      "kwh": 73.0,
+      "base": 14.6,
+      "peak": 400,
+      "masse": 2060
+    },
+    {
+      "brand": "Xpeng",
+      "model": "P7+ AWD Performance",
+      "kwh": 73.0,
+      "base": 15.6,
+      "peak": 400,
+      "masse": 2160
     }
   ]
 }

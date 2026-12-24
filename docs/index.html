@@ -71,6 +71,14 @@
          border:1px solid rgba(255,255,255,.35);box-shadow:0 30px 60px rgba(10,20,60,.35)}
   .phone img{display:block;width:100%;height:auto;border-radius:22px}
 
+  /* Facture du haut : remplace la capture pour les visiteurs d'une pub qui montre ce trajet */
+  .recu{justify-self:center;width:min(380px,100%);background:#0E1116;color:#fff;border-radius:24px;padding:24px;box-shadow:0 30px 60px rgba(10,20,60,.35)}
+  .recu[hidden],.phone[hidden]{display:none}
+  .recu .trajet{font-size:14px;font-weight:700;color:#9AA3B2;margin:0 0 14px}
+  .recu .ligne{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:19px;font-weight:600;padding:5px 0}
+  .recu .total{border-top:1px solid #2C3442;margin-top:10px;padding-top:14px}
+  .recu .total b{font-size:32px;letter-spacing:-.02em;color:#7D9BFF}
+
   /* Facture */
   .bill{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
   .tile{border-radius:22px;padding:22px;background:var(--s1);border:1px solid var(--line)}
@@ -151,7 +159,13 @@
         <p class="ios" hidden><b>Wattlas existe pour l'instant sur Android uniquement.</b> Pas encore sur iPhone : vous pouvez tout de même lire comment il calcule, plus bas.</p>
         <p class="trust"><b>Pour Android</b> · gratuit · sans compte · sans publicité · France</p>
       </div>
-      <div class="phone"><img src="capture-itineraires-v06.jpg" width="540" height="1200" alt="Écran de Wattlas : itinéraires comparés vers Marseille — autoroute 6 h 41 pour 94,70 €, mix autoroute 6 h 44 pour 86,30 €, péage et recharge détaillés, pause déjeuner comprise."></div>
+      <div class="recu" id="recu" hidden>
+        <p class="trajet">Bordeaux → Dijon · 572 km · 2 arrêts</p>
+        <div class="ligne"><span>Recharge</span><b>45,13 €</b></div>
+        <div class="ligne"><span>Péage</span><b>27,85 €</b></div>
+        <div class="ligne total"><span>Total</span><b>72,98 €</b></div>
+      </div>
+      <div class="phone" id="capture"><img src="capture-itineraires-v06.jpg" width="540" height="1200" alt="Écran de Wattlas : itinéraires comparés vers Marseille — autoroute 6 h 41 pour 94,70 €, mix autoroute 6 h 44 pour 86,30 €, péage et recharge détaillés, pause déjeuner comprise."></div>
     </div>
   </div>
 </header>
@@ -285,12 +299,23 @@
       texte: "Par l'autoroute, 155 € de recharge et de péage. Par les nationales, 61 €, pour 2 h 30 de route en plus. " +
              "Wattlas fait ce calcul pour <b>votre</b> trajet, avant de partir. Même sans réseau." +
              "<span class=\"exemple\">Exemple : Paris → Marseille en VW ID.4, par 0 °C.</span>"
+    },
+    // Pub Meta « Fêtes 2026 » (utm_campaign=fetes2026), mêmes chiffres que son image.
+    fetes: {
+      titre: "Partir pour les fêtes en électrique ?",
+      texte: "Bordeaux → Dijon : 45,13 € de recharge et 27,85 € de péage, soit 72,98 €. " +
+             "Wattlas fait ce calcul pour <b>votre</b> trajet, avant de partir.",
+      facture: true
     }
   };
   for (var cle in accroches) {
     if (camp.indexOf(cle) === 0) {
       document.getElementById('titre').textContent = accroches[cle].titre;
       document.getElementById('accroche').innerHTML = accroches[cle].texte;
+      if (accroches[cle].facture) {
+        document.getElementById('recu').hidden = false;
+        document.getElementById('capture').hidden = true;
+      }
       break;
     }
   }

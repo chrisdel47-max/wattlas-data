@@ -8,7 +8,8 @@
       "kwh": 51.0,
       "base": 13.3,
       "peak": 100,
-      "masse": 1620
+      "masse": 1620,
+      "alias": "Alfa Romeo JuniorElettrica"
     },
     {
       "brand": "Alpine",
@@ -24,7 +25,8 @@
       "kwh": 94.9,
       "base": 13.3,
       "peak": 270,
-      "masse": 2270
+      "masse": 2270,
+      "alias": "Audi A6 e tron | Audi A6 etron | Audi A6etron"
     },
     {
       "brand": "Audi",
@@ -32,7 +34,8 @@
       "kwh": 86.5,
       "base": 20.5,
       "peak": 150,
-      "masse": 2560
+      "masse": 2560,
+      "alias": "Audi e tron 55 (2019 2022) | Audi etron 55 (20192022) | Audi etron5520192022 | Audi tron 55 (2019-2022)"
     },
     {
       "brand": "Audi",
@@ -40,7 +43,8 @@
       "kwh": 97.0,
       "base": 18.2,
       "peak": 320,
-      "masse": 2410
+      "masse": 2410,
+      "alias": "Audi e tron GT | Audi etron GT | Audi etronGT | Audi tron GT"
     },
     {
       "brand": "Audi",
@@ -48,7 +52,8 @@
       "kwh": 52.0,
       "base": 15.1,
       "peak": 100,
-      "masse": 2000
+      "masse": 2000,
+      "alias": "Audi Q4 35 e tron | Audi Q4 35 etron | Audi Q435etron"
     },
     {
       "brand": "Audi",
@@ -56,7 +61,8 @@
       "kwh": 76.6,
       "base": 16.9,
       "peak": 135,
-      "masse": 2140
+      "masse": 2140,
+      "alias": "Audi Q4 40 e tron | Audi Q4 40 etron | Audi Q440etron"
     },
     {
       "brand": "Audi",
@@ -64,7 +70,8 @@
       "kwh": 76.6,
       "base": 16.5,
       "peak": 175,
-      "masse": 2150
+      "masse": 2150,
+      "alias": "Audi Q4 45 e tron | Audi Q4 45 etron | Audi Q445etron"
     },
     {
       "brand": "Audi",
@@ -72,7 +79,8 @@
       "kwh": 94.9,
       "base": 17.4,
       "peak": 260,
-      "masse": 2350
+      "masse": 2350,
+      "alias": "Audi Q6 e tron | Audi Q6 etron | Audi Q6etron"
     },
     {
       "brand": "Audi",
@@ -80,7 +88,8 @@
       "kwh": 106.0,
       "base": 19.6,
       "peak": 170,
-      "masse": 2660
+      "masse": 2660,
+      "alias": "Audi Q8 e tron 55 | Audi Q8 etron 55 | Audi Q8etron55"
     },
     {
       "brand": "BMW",
@@ -88,7 +97,8 @@
       "kwh": 37.9,
       "base": 14.1,
       "peak": 50,
-      "masse": 1420
+      "masse": 1420,
+      "alias": "BMW i3120Ah"
     },
     {
       "brand": "BMW",
@@ -96,7 +106,8 @@
       "kwh": 80.7,
       "base": 15.7,
       "peak": 205,
-      "masse": 2130
+      "masse": 2130,
+      "alias": "BMW i4eDrive40"
     },
     {
       "brand": "BMW",
@@ -104,7 +115,8 @@
       "kwh": 81.2,
       "base": 14.7,
       "peak": 205,
-      "masse": 2280
+      "masse": 2280,
+      "alias": "BMW i5eDrive40"
     },
     {
       "brand": "BMW",
@@ -112,7 +124,8 @@
       "kwh": 101.7,
       "base": 17.4,
       "peak": 195,
-      "masse": 2720
+      "masse": 2720,
+      "alias": "BMW i7xDrive60"
     },
     {
       "brand": "BMW",
@@ -120,7 +133,8 @@
       "kwh": 94.8,
       "base": 16.5,
       "peak": 175,
-      "masse": 2520
+      "masse": 2520,
+      "alias": "BMW iXxDrive45"
     },
     {
       "brand": "BMW",
@@ -128,7 +142,8 @@
       "kwh": 64.7,
       "base": 16.5,
       "peak": 130,
-      "masse": 2010
+      "masse": 2010,
+      "alias": "BMW iX1xDrive30"
     },
     {
       "brand": "BMW",
@@ -136,7 +151,8 @@
       "kwh": 64.8,
       "base": 13.3,
       "peak": 130,
-      "masse": 2020
+      "masse": 2020,
+      "alias": "BMW iX2eDrive20"
     },
     {
       "brand": "BMW",
@@ -152,7 +168,8 @@
       "kwh": 108.7,
       "base": 14.2,
       "peak": 400,
-      "masse": 2360
+      "masse": 2360,
+      "alias": "BMW iX350xDrive2025"
     },
     {
       "brand": "BYD",
@@ -160,7 +177,8 @@
       "kwh": 45.1,
       "base": 13.7,
       "peak": 65,
-      "masse": 1520
+      "masse": 1520,
+      "alias": "BYD Atto245kWh"
     },
     {
       "brand": "BYD",
@@ -168,7 +186,8 @@
       "kwh": 64.8,
       "base": 14.7,
       "peak": 155,
-      "masse": 1800
+      "masse": 1800,
+      "alias": "BYD Atto265kWh"
     },
     {
       "brand": "BYD",
@@ -176,7 +195,8 @@
       "kwh": 60.5,
       "base": 17.8,
       "peak": 88,
-      "masse": 1750
+      "masse": 1750,
+      "alias": "BYD Atto3"
     },
     {
       "brand": "BYD",
@@ -192,7 +212,8 @@
       "kwh": 43.2,
       "base": 13.5,
       "peak": 85,
-      "masse": 1440
+      "masse": 1440,
+      "alias": "BYD DolphinSurf43kWh"
     },
     {
       "brand": "BYD",
@@ -200,7 +221,8 @@
       "kwh": 82.5,
       "base": 16.4,
       "peak": 150,
-      "masse": 2190
+      "masse": 2190,
+      "alias": "BYD SealAWD"
     },
     {
       "brand": "BYD",
@@ -208,7 +230,8 @@
       "kwh": 82.5,
       "base": 14.8,
       "peak": 150,
-      "masse": 2130
+      "masse": 2130,
+      "alias": "BYD SealRWD"
     },
     {
       "brand": "BYD",
@@ -216,7 +239,8 @@
       "kwh": 71.8,
       "base": 16.8,
       "peak": 115,
-      "masse": 2100
+      "masse": 2100,
+      "alias": "BYD SealU"
     },
     {
       "brand": "BYD",
@@ -224,7 +248,8 @@
       "kwh": 82.5,
       "base": 16.5,
       "peak": 150,
-      "masse": 2300
+      "masse": 2300,
+      "alias": "BYD Sealion7RWD"
     },
     {
       "brand": "Citroën",
@@ -232,7 +257,8 @@
       "kwh": 46.3,
       "base": 18.7,
       "peak": 100,
-      "masse": 1850
+      "masse": 1850,
+      "alias": "Citroen e-Berlingo 50 kWh | Citroen e Berlingo 50 kWh | Citroen eBerlingo 50 kWh | Citroen eBerlingo50kWh | Citroen Berlingo 50 kWh"
     },
     {
       "brand": "Citroën",
@@ -240,7 +266,8 @@
       "kwh": 44.0,
       "base": 15.0,
       "peak": 100,
-      "masse": 1450
+      "masse": 1450,
+      "alias": "Citroen e-C3 | Citroen e C3 | Citroen eC3 | Citroen C3"
     },
     {
       "brand": "Citroën",
@@ -248,7 +275,8 @@
       "kwh": 44.0,
       "base": 15.1,
       "peak": 100,
-      "masse": 1640
+      "masse": 1640,
+      "alias": "Citroen e-C3 Aircross 44 kWh | Citroen e C3 Aircross 44 kWh | Citroen eC3 Aircross 44 kWh | Citroen eC3Aircross44kWh | Citroen C3 Aircross 44 kWh"
     },
     {
       "brand": "Citroën",
@@ -256,7 +284,8 @@
       "kwh": 51.0,
       "base": 14.7,
       "peak": 100,
-      "masse": 1700
+      "masse": 1700,
+      "alias": "Citroen e-C3 Aircross 54 kWh | Citroen e C3 Aircross 54 kWh | Citroen eC3 Aircross 54 kWh | Citroen eC3Aircross54kWh | Citroen C3 Aircross 54 kWh"
     },
     {
       "brand": "Citroën",
@@ -264,7 +293,8 @@
       "kwh": 46.3,
       "base": 15.5,
       "peak": 100,
-      "masse": 1620
+      "masse": 1620,
+      "alias": "Citroen e-C4 50 kWh | Citroen e C4 50 kWh | Citroen eC4 50 kWh | Citroen eC450kWh | Citroen C4 50 kWh"
     },
     {
       "brand": "Citroën",
@@ -272,7 +302,8 @@
       "kwh": 51.0,
       "base": 15.5,
       "peak": 100,
-      "masse": 1620
+      "masse": 1620,
+      "alias": "Citroen e-C4 54 kWh | Citroen e C4 54 kWh | Citroen eC4 54 kWh | Citroen eC454kWh | Citroen C4 54 kWh"
     },
     {
       "brand": "Citroën",
@@ -280,7 +311,8 @@
       "kwh": 46.3,
       "base": 15.3,
       "peak": 100,
-      "masse": 1640
+      "masse": 1640,
+      "alias": "Citroen e-C4 X 50 kWh | Citroen e C4 X 50 kWh | Citroen eC4 X 50 kWh | Citroen eC4X50kWh | Citroen C4 X 50 kWh"
     },
     {
       "brand": "Citroën",
@@ -288,7 +320,8 @@
       "kwh": 51.0,
       "base": 15.3,
       "peak": 100,
-      "masse": 1640
+      "masse": 1640,
+      "alias": "Citroen e-C4 X 54 kWh | Citroen e C4 X 54 kWh | Citroen eC4 X 54 kWh | Citroen eC4X54kWh | Citroen C4 X 54 kWh"
     },
     {
       "brand": "Citroën",
@@ -296,7 +329,8 @@
       "kwh": 73.0,
       "base": 14.2,
       "peak": 160,
-      "masse": 2050
+      "masse": 2050,
+      "alias": "Citroen e-C5 Aircross 73 kWh | Citroen e C5 Aircross 73 kWh | Citroen eC5 Aircross 73 kWh | Citroen eC5Aircross73kWh | Citroen C5 Aircross 73 kWh"
     },
     {
       "brand": "Citroën",
@@ -304,7 +338,8 @@
       "kwh": 97.0,
       "base": 14.2,
       "peak": 160,
-      "masse": 2200
+      "masse": 2200,
+      "alias": "Citroen e-C5 Aircross 97 kWh | Citroen e C5 Aircross 97 kWh | Citroen eC5 Aircross 97 kWh | Citroen eC5Aircross97kWh | Citroen C5 Aircross 97 kWh"
     },
     {
       "brand": "Cupra",
@@ -312,7 +347,8 @@
       "kwh": 58.0,
       "base": 15.7,
       "peak": 120,
-      "masse": 1780
+      "masse": 1780,
+      "alias": "Cupra Born58kWh"
     },
     {
       "brand": "Cupra",
@@ -320,7 +356,8 @@
       "kwh": 77.0,
       "base": 16.0,
       "peak": 170,
-      "masse": 1900
+      "masse": 1900,
+      "alias": "Cupra Born77kWh"
     },
     {
       "brand": "Cupra",
@@ -328,7 +365,8 @@
       "kwh": 79.0,
       "base": 14.5,
       "peak": 185,
-      "masse": 2020
+      "masse": 2020,
+      "alias": "Cupra BornVZ79kWh"
     },
     {
       "brand": "Cupra",
@@ -336,7 +374,8 @@
       "kwh": 77.0,
       "base": 14.2,
       "peak": 135,
-      "masse": 2160
+      "masse": 2160,
+      "alias": "Cupra TavascanEndurance"
     },
     {
       "brand": "Cupra",
@@ -344,7 +383,8 @@
       "kwh": 77.0,
       "base": 15.6,
       "peak": 135,
-      "masse": 2260
+      "masse": 2260,
+      "alias": "Cupra TavascanVZ"
     },
     {
       "brand": "Dacia",
@@ -360,7 +400,8 @@
       "kwh": 46.3,
       "base": 15.5,
       "peak": 100,
-      "masse": 1600
+      "masse": 1600,
+      "alias": "DS DS 3 Crossback E Tense 50 kWh | DS DS 3 Crossback ETense 50 kWh | DS DS3CrossbackETense50kWh"
     },
     {
       "brand": "DS",
@@ -368,7 +409,8 @@
       "kwh": 51.0,
       "base": 13.8,
       "peak": 100,
-      "masse": 1600
+      "masse": 1600,
+      "alias": "DS DS 3 E Tense 54 kWh | DS DS 3 ETense 54 kWh | DS DS3ETense54kWh"
     },
     {
       "brand": "DS",
@@ -376,7 +418,8 @@
       "kwh": 58.3,
       "base": 13.5,
       "peak": 100,
-      "masse": 1800
+      "masse": 1800,
+      "alias": "DS N4 E-Tense | DS N4 E Tense | DS N4 ETense | DS N4ETense"
     },
     {
       "brand": "Fiat",
@@ -384,7 +427,8 @@
       "kwh": 21.3,
       "base": 11.6,
       "peak": 50,
-      "masse": 1360
+      "masse": 1360,
+      "alias": "Fiat 500e24kWh"
     },
     {
       "brand": "Fiat",
@@ -392,7 +436,8 @@
       "kwh": 37.3,
       "base": 13.4,
       "peak": 85,
-      "masse": 1370
+      "masse": 1370,
+      "alias": "Fiat 500e42kWh"
     },
     {
       "brand": "Fiat",
@@ -408,7 +453,8 @@
       "kwh": 43.8,
       "base": 15.0,
       "peak": 100,
-      "masse": 1590
+      "masse": 1590,
+      "alias": "Fiat Grande Panda electrique | Fiat GrandePandaelectrique"
     },
     {
       "brand": "Ford",
@@ -416,7 +462,8 @@
       "kwh": 77.0,
       "base": 13.8,
       "peak": 135,
-      "masse": 2180
+      "masse": 2180,
+      "alias": "Ford CapriERRWD"
     },
     {
       "brand": "Ford",
@@ -424,7 +471,8 @@
       "kwh": 77.0,
       "base": 15.8,
       "peak": 135,
-      "masse": 2170
+      "masse": 2170,
+      "alias": "Ford ExplorerEVER"
     },
     {
       "brand": "Ford",
@@ -432,7 +480,8 @@
       "kwh": 52.0,
       "base": 13.9,
       "peak": 145,
-      "masse": 2000
+      "masse": 2000,
+      "alias": "Ford ExplorerEVSR"
     },
     {
       "brand": "Ford",
@@ -440,7 +489,8 @@
       "kwh": 91.0,
       "base": 17.4,
       "peak": 150,
-      "masse": 2200
+      "masse": 2200,
+      "alias": "Ford Mustang Mach E ER | Ford Mustang MachE ER | Ford MustangMachEER"
     },
     {
       "brand": "Ford",
@@ -448,7 +498,8 @@
       "kwh": 72.6,
       "base": 15.5,
       "peak": 115,
-      "masse": 2080
+      "masse": 2080,
+      "alias": "Ford Mustang Mach E SR | Ford Mustang MachE SR | Ford MustangMachESR"
     },
     {
       "brand": "Ford",
@@ -456,7 +507,8 @@
       "kwh": 43.6,
       "base": 13.5,
       "peak": 100,
-      "masse": 1563
+      "masse": 1563,
+      "alias": "Ford Puma Gen E | Ford Puma GenE | Ford PumaGenE"
     },
     {
       "brand": "Honda",
@@ -472,7 +524,8 @@
       "kwh": 61.9,
       "base": 16.4,
       "peak": 78,
-      "masse": 1750
+      "masse": 1750,
+      "alias": "Honda eNy1"
     },
     {
       "brand": "Hyundai",
@@ -480,7 +533,8 @@
       "kwh": 46.0,
       "base": 13.4,
       "peak": 85,
-      "masse": 1400
+      "masse": 1400,
+      "alias": "Hyundai Inster49kWh"
     },
     {
       "brand": "Hyundai",
@@ -488,7 +542,8 @@
       "kwh": 28.0,
       "base": 12.9,
       "peak": 70,
-      "masse": 1500
+      "masse": 1500,
+      "alias": "Hyundai Ioniq28kWh"
     },
     {
       "brand": "Hyundai",
@@ -496,7 +551,8 @@
       "kwh": 38.3,
       "base": 12.3,
       "peak": 44,
-      "masse": 1600
+      "masse": 1600,
+      "alias": "Hyundai Ioniq38kWh"
     },
     {
       "brand": "Hyundai",
@@ -504,7 +560,8 @@
       "kwh": 58.0,
       "base": 15.8,
       "peak": 175,
-      "masse": 1830
+      "masse": 1830,
+      "alias": "Hyundai Ioniq558kWh"
     },
     {
       "brand": "Hyundai",
@@ -512,7 +569,8 @@
       "kwh": 77.4,
       "base": 16.4,
       "peak": 233,
-      "masse": 1980
+      "masse": 1980,
+      "alias": "Hyundai Ioniq577kWh"
     },
     {
       "brand": "Hyundai",
@@ -520,7 +578,8 @@
       "kwh": 80.0,
       "base": 14.7,
       "peak": 260,
-      "masse": 2080
+      "masse": 2080,
+      "alias": "Hyundai Ioniq584kWh"
     },
     {
       "brand": "Hyundai",
@@ -528,7 +587,8 @@
       "kwh": 77.4,
       "base": 13.9,
       "peak": 233,
-      "masse": 1930
+      "masse": 1930,
+      "alias": "Hyundai Ioniq677kWh"
     },
     {
       "brand": "Hyundai",
@@ -536,7 +596,8 @@
       "kwh": 80.0,
       "base": 12.7,
       "peak": 263,
-      "masse": 2000
+      "masse": 2000,
+      "alias": "Hyundai Ioniq684kWh"
     },
     {
       "brand": "Hyundai",
@@ -544,7 +605,8 @@
       "kwh": 106.0,
       "base": 18.3,
       "peak": 240,
-      "masse": 2730
+      "masse": 2730,
+      "alias": "Hyundai Ioniq9"
     },
     {
       "brand": "Hyundai",
@@ -552,7 +614,8 @@
       "kwh": 39.2,
       "base": 12.8,
       "peak": 44,
-      "masse": 1540
+      "masse": 1540,
+      "alias": "Hyundai Kona 39 kWh (2018 2023) | Hyundai Kona 39 kWh (20182023) | Hyundai Kona39kWh20182023"
     },
     {
       "brand": "Hyundai",
@@ -560,7 +623,8 @@
       "kwh": 48.4,
       "base": 13.6,
       "peak": 75,
-      "masse": 1670
+      "masse": 1670,
+      "alias": "Hyundai Kona48kWh2023"
     },
     {
       "brand": "Hyundai",
@@ -568,7 +632,8 @@
       "kwh": 64.0,
       "base": 13.0,
       "peak": 77,
-      "masse": 1690
+      "masse": 1690,
+      "alias": "Hyundai Kona 64 kWh (2018 2023) | Hyundai Kona 64 kWh (20182023) | Hyundai Kona64kWh20182023"
     },
     {
       "brand": "Hyundai",
@@ -576,7 +641,8 @@
       "kwh": 65.4,
       "base": 13.8,
       "peak": 105,
-      "masse": 1770
+      "masse": 1770,
+      "alias": "Hyundai Kona65kWh2023"
     },
     {
       "brand": "Jeep",
@@ -584,7 +650,8 @@
       "kwh": 51.0,
       "base": 14.6,
       "peak": 100,
-      "masse": 1540
+      "masse": 1540,
+      "alias": "Jeep AvengerElectric"
     },
     {
       "brand": "Jeep",
@@ -592,7 +659,8 @@
       "kwh": 71.0,
       "base": 15.6,
       "peak": 160,
-      "masse": 2200
+      "masse": 2200,
+      "alias": "Jeep CompassElectric"
     },
     {
       "brand": "Kia",
@@ -600,7 +668,8 @@
       "kwh": 64.0,
       "base": 14.0,
       "peak": 77,
-      "masse": 1760
+      "masse": 1760,
+      "alias": "Kia e Soul 64 kWh | Kia eSoul 64 kWh | Kia eSoul64kWh | Kia Soul 64 kWh"
     },
     {
       "brand": "Kia",
@@ -608,7 +677,8 @@
       "kwh": 58.0,
       "base": 14.5,
       "peak": 115,
-      "masse": 1625
+      "masse": 1625,
+      "alias": "Kia EV261kWh"
     },
     {
       "brand": "Kia",
@@ -616,7 +686,8 @@
       "kwh": 55.0,
       "base": 13.3,
       "peak": 101,
-      "masse": 1840
+      "masse": 1840,
+      "alias": "Kia EV358kWh"
     },
     {
       "brand": "Kia",
@@ -624,7 +695,8 @@
       "kwh": 81.4,
       "base": 14.8,
       "peak": 128,
-      "masse": 1890
+      "masse": 1890,
+      "alias": "Kia EV381kWh"
     },
     {
       "brand": "Kia",
@@ -632,7 +704,8 @@
       "kwh": 78.0,
       "base": 12.9,
       "peak": 128,
-      "masse": 1900
+      "masse": 1900,
+      "alias": "Kia EV481kWh"
     },
     {
       "brand": "Kia",
@@ -640,7 +713,8 @@
       "kwh": 78.0,
       "base": 15.1,
       "peak": 140,
-      "masse": 2030
+      "masse": 2030,
+      "alias": "Kia EV581kWh"
     },
     {
       "brand": "Kia",
@@ -648,7 +722,8 @@
       "kwh": 77.4,
       "base": 15.8,
       "peak": 233,
-      "masse": 1990
+      "masse": 1990,
+      "alias": "Kia EV677kWh"
     },
     {
       "brand": "Kia",
@@ -656,7 +731,8 @@
       "kwh": 80.0,
       "base": 14.7,
       "peak": 258,
-      "masse": 2060
+      "masse": 2060,
+      "alias": "Kia EV684kWh"
     },
     {
       "brand": "Kia",
@@ -664,7 +740,8 @@
       "kwh": 99.8,
       "base": 19.0,
       "peak": 210,
-      "masse": 2610
+      "masse": 2610,
+      "alias": "Kia EV999kWh"
     },
     {
       "brand": "Kia",
@@ -672,7 +749,8 @@
       "kwh": 64.8,
       "base": 14.9,
       "peak": 80,
-      "masse": 1740
+      "masse": 1740,
+      "alias": "Kia NiroEV"
     },
     {
       "brand": "Lancia",
@@ -712,7 +790,8 @@
       "kwh": 64.0,
       "base": 15.6,
       "peak": 150,
-      "masse": 2110
+      "masse": 2110,
+      "alias": "Lexus RZ450e"
     },
     {
       "brand": "Lexus",
@@ -720,7 +799,8 @@
       "kwh": 64.0,
       "base": 14.9,
       "peak": 50,
-      "masse": 1860
+      "masse": 1860,
+      "alias": "Lexus UX300e"
     },
     {
       "brand": "Mazda",
@@ -736,7 +816,8 @@
       "kwh": 80.0,
       "base": 16.5,
       "peak": 90,
-      "masse": 2000
+      "masse": 2000,
+      "alias": "Mazda 6eLongRange"
     },
     {
       "brand": "Mazda",
@@ -744,7 +825,8 @@
       "kwh": 30.0,
       "base": 15.5,
       "peak": 36,
-      "masse": 1720
+      "masse": 1720,
+      "alias": "Mazda MX 30 | Mazda MX30"
     },
     {
       "brand": "Mercedes",
@@ -752,7 +834,8 @@
       "kwh": 85.0,
       "base": 10.9,
       "peak": 320,
-      "masse": 2060
+      "masse": 2060,
+      "alias": "Mercedes CLA 250+ electrique | Mercedes CLA250electrique"
     },
     {
       "brand": "Mercedes",
@@ -760,7 +843,7 @@
       "kwh": 66.5,
       "base": 15.7,
       "peak": 100,
-      "alias": "Mercedes-Benz",
+      "alias": "Mercedes-Benz | Mercedes EQA250",
       "masse": 2040
     },
     {
@@ -769,7 +852,7 @@
       "kwh": 66.5,
       "base": 17.4,
       "peak": 100,
-      "alias": "Mercedes-Benz",
+      "alias": "Mercedes-Benz | Mercedes EQB300",
       "masse": 2180
     },
     {
@@ -778,7 +861,8 @@
       "kwh": 89.0,
       "base": 14.7,
       "peak": 170,
-      "masse": 2360
+      "masse": 2360,
+      "alias": "Mercedes EQE350"
     },
     {
       "brand": "Mercedes",
@@ -786,7 +870,8 @@
       "kwh": 89.0,
       "base": 16.6,
       "peak": 170,
-      "masse": 2540
+      "masse": 2540,
+      "alias": "Mercedes EQESUV350"
     },
     {
       "brand": "Mercedes",
@@ -794,7 +879,8 @@
       "kwh": 108.4,
       "base": 15.0,
       "peak": 200,
-      "masse": 2480
+      "masse": 2480,
+      "alias": "Mercedes EQS450"
     },
     {
       "brand": "Mercedes",
@@ -802,7 +888,8 @@
       "kwh": 94.0,
       "base": 14.6,
       "peak": 330,
-      "masse": 2460
+      "masse": 2460,
+      "alias": "Mercedes GLC 400 4MATIC electrique | Mercedes GLC4004MATICelectrique"
     },
     {
       "brand": "MG",
@@ -819,7 +906,8 @@
       "kwh": 73.5,
       "base": 14.2,
       "peak": 150,
-      "masse": 2180
+      "masse": 2180,
+      "alias": "MG IM5LongRange75kWh"
     },
     {
       "brand": "MG",
@@ -827,7 +915,7 @@
       "kwh": 70.0,
       "base": 17.4,
       "peak": 92,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG MarvelR",
       "masse": 1930
     },
     {
@@ -836,7 +924,7 @@
       "kwh": 50.8,
       "base": 14.6,
       "peak": 117,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG MG451kWh",
       "masse": 1660
     },
     {
@@ -845,7 +933,7 @@
       "kwh": 61.7,
       "base": 15.1,
       "peak": 140,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG MG464kWh",
       "masse": 1690
     },
     {
@@ -854,7 +942,7 @@
       "kwh": 74.4,
       "base": 15.3,
       "peak": 144,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG MG477kWh",
       "masse": 1800
     },
     {
@@ -863,7 +951,7 @@
       "kwh": 52.8,
       "base": 13.7,
       "peak": 87,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG MG4Urban54kWh",
       "masse": 1520
     },
     {
@@ -872,7 +960,7 @@
       "kwh": 61.7,
       "base": 15.7,
       "peak": 140,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG MG4XPower",
       "masse": 1800
     },
     {
@@ -890,7 +978,7 @@
       "kwh": 49.1,
       "base": 13.6,
       "peak": 120,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG S5EV49kWh",
       "masse": 1620
     },
     {
@@ -899,7 +987,7 @@
       "kwh": 62.2,
       "base": 14.2,
       "peak": 139,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG S5EV64kWh",
       "masse": 1700
     },
     {
@@ -908,7 +996,7 @@
       "kwh": 68.3,
       "base": 16.4,
       "peak": 92,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG ZSEV",
       "masse": 1620
     },
     {
@@ -917,7 +1005,7 @@
       "kwh": 49.1,
       "base": 15.2,
       "peak": 76,
-      "alias": "Morris Garages",
+      "alias": "Morris Garages | MG ZSEV51kWh",
       "masse": 1540
     },
     {
@@ -926,7 +1014,8 @@
       "kwh": 49.2,
       "base": 13.2,
       "peak": 95,
-      "masse": 1780
+      "masse": 1780,
+      "alias": "Mini AcemanSE"
     },
     {
       "brand": "Mini",
@@ -934,7 +1023,8 @@
       "kwh": 36.6,
       "base": 12.5,
       "peak": 75,
-      "masse": 1620
+      "masse": 1620,
+      "alias": "Mini CooperE202437kWh"
     },
     {
       "brand": "Mini",
@@ -942,7 +1032,8 @@
       "kwh": 49.2,
       "base": 13.8,
       "peak": 95,
-      "masse": 1680
+      "masse": 1680,
+      "alias": "Mini CooperSE"
     },
     {
       "brand": "Mini",
@@ -950,7 +1041,8 @@
       "kwh": 49.2,
       "base": 12.5,
       "peak": 95,
-      "masse": 1680
+      "masse": 1680,
+      "alias": "Mini CooperSE202449kWh"
     },
     {
       "brand": "Mini",
@@ -958,7 +1050,8 @@
       "kwh": 64.6,
       "base": 14.7,
       "peak": 130,
-      "masse": 2050
+      "masse": 2050,
+      "alias": "Mini CountrymanE"
     },
     {
       "brand": "Nissan",
@@ -966,7 +1059,8 @@
       "kwh": 63.0,
       "base": 15.4,
       "peak": 130,
-      "masse": 1920
+      "masse": 1920,
+      "alias": "Nissan Ariya63kWh"
     },
     {
       "brand": "Nissan",
@@ -974,7 +1068,8 @@
       "kwh": 87.0,
       "base": 16.6,
       "peak": 130,
-      "masse": 2200
+      "masse": 2200,
+      "alias": "Nissan Ariya87kWh"
     },
     {
       "brand": "Nissan",
@@ -982,7 +1077,8 @@
       "kwh": 39.0,
       "base": 15.2,
       "peak": 46,
-      "masse": 1580
+      "masse": 1580,
+      "alias": "Nissan Leaf40kWh"
     },
     {
       "brand": "Nissan",
@@ -990,7 +1086,8 @@
       "kwh": 75.1,
       "base": 12.2,
       "peak": 150,
-      "masse": 1950
+      "masse": 1950,
+      "alias": "Nissan Leaf75kWh2025"
     },
     {
       "brand": "Nissan",
@@ -998,7 +1095,8 @@
       "kwh": 59.0,
       "base": 16.0,
       "peak": 100,
-      "masse": 1740
+      "masse": 1740,
+      "alias": "Nissan Leafe62kWh"
     },
     {
       "brand": "Nissan",
@@ -1006,7 +1104,8 @@
       "kwh": 52.0,
       "base": 12.7,
       "peak": 100,
-      "masse": 1530
+      "masse": 1530,
+      "alias": "Nissan Micra electrique 52 kWh | Nissan Micraelectrique52kWh"
     },
     {
       "brand": "Opel",
@@ -1014,7 +1113,8 @@
       "kwh": 51.0,
       "base": 13.8,
       "peak": 100,
-      "masse": 1680
+      "masse": 1680,
+      "alias": "Opel AstraElectric54kWh"
     },
     {
       "brand": "Opel",
@@ -1022,7 +1122,8 @@
       "kwh": 51.0,
       "base": 14.6,
       "peak": 100,
-      "masse": 1530
+      "masse": 1530,
+      "alias": "Opel CorsaElectric54kWh"
     },
     {
       "brand": "Opel",
@@ -1030,7 +1131,8 @@
       "kwh": 46.3,
       "base": 14.6,
       "peak": 100,
-      "masse": 1530
+      "masse": 1530,
+      "alias": "Opel Corsa e 50 kWh | Opel Corsae 50 kWh | Opel Corsae50kWh"
     },
     {
       "brand": "Opel",
@@ -1038,7 +1140,8 @@
       "kwh": 43.0,
       "base": 14.2,
       "peak": 100,
-      "masse": 1570
+      "masse": 1570,
+      "alias": "Opel FronteraElectric44kWh"
     },
     {
       "brand": "Opel",
@@ -1046,7 +1149,8 @@
       "kwh": 73.0,
       "base": 15.4,
       "peak": 160,
-      "masse": 2090
+      "masse": 2090,
+      "alias": "Opel GrandlandElectric73kWh"
     },
     {
       "brand": "Opel",
@@ -1054,7 +1158,8 @@
       "kwh": 51.0,
       "base": 15.3,
       "peak": 100,
-      "masse": 1600
+      "masse": 1600,
+      "alias": "Opel MokkaElectric54kWh"
     },
     {
       "brand": "Opel",
@@ -1062,7 +1167,8 @@
       "kwh": 46.3,
       "base": 15.3,
       "peak": 100,
-      "masse": 1600
+      "masse": 1600,
+      "alias": "Opel Mokka e 50 kWh | Opel Mokkae 50 kWh | Opel Mokkae50kWh"
     },
     {
       "brand": "Peugeot",
@@ -1070,7 +1176,8 @@
       "kwh": 46.3,
       "base": 15.8,
       "peak": 100,
-      "masse": 1620
+      "masse": 1620,
+      "alias": "Peugeot e 2008 50 kWh (2019 2023) | Peugeot e2008 50 kWh (20192023) | Peugeot e200850kWh20192023 | Peugeot 2008 50 kWh (2019-2023)"
     },
     {
       "brand": "Peugeot",
@@ -1078,7 +1185,8 @@
       "kwh": 51.0,
       "base": 15.1,
       "peak": 100,
-      "masse": 1610
+      "masse": 1610,
+      "alias": "Peugeot e 2008 54 kWh | Peugeot e2008 54 kWh | Peugeot e200854kWh | Peugeot 2008 54 kWh"
     },
     {
       "brand": "Peugeot",
@@ -1086,7 +1194,8 @@
       "kwh": 46.3,
       "base": 14.2,
       "peak": 100,
-      "masse": 1530
+      "masse": 1530,
+      "alias": "Peugeot e 208 50 kWh (2019 2023) | Peugeot e208 50 kWh (20192023) | Peugeot e20850kWh20192023 | Peugeot 208 50 kWh (2019-2023)"
     },
     {
       "brand": "Peugeot",
@@ -1094,7 +1203,8 @@
       "kwh": 48.1,
       "base": 13.8,
       "peak": 100,
-      "masse": 1530
+      "masse": 1530,
+      "alias": "Peugeot e 208 51 kWh | Peugeot e208 51 kWh | Peugeot e20851kWh | Peugeot 208 51 kWh"
     },
     {
       "brand": "Peugeot",
@@ -1102,7 +1212,8 @@
       "kwh": 73.0,
       "base": 15.7,
       "peak": 160,
-      "masse": 2180
+      "masse": 2180,
+      "alias": "Peugeot e 3008 73 kWh | Peugeot e3008 73 kWh | Peugeot e300873kWh | Peugeot 3008 73 kWh"
     },
     {
       "brand": "Peugeot",
@@ -1110,7 +1221,8 @@
       "kwh": 96.9,
       "base": 15.0,
       "peak": 160,
-      "masse": 2180
+      "masse": 2180,
+      "alias": "Peugeot e 3008 97 kWh | Peugeot e3008 97 kWh | Peugeot e300897kWh | Peugeot 3008 97 kWh"
     },
     {
       "brand": "Peugeot",
@@ -1118,7 +1230,8 @@
       "kwh": 51.0,
       "base": 13.9,
       "peak": 100,
-      "masse": 1690
+      "masse": 1690,
+      "alias": "Peugeot e 308 | Peugeot e308 | Peugeot 308"
     },
     {
       "brand": "Peugeot",
@@ -1126,7 +1239,8 @@
       "kwh": 58.2,
       "base": 13.9,
       "peak": 120,
-      "masse": 1790
+      "masse": 1790,
+      "alias": "Peugeot e 408 | Peugeot e408 | Peugeot 408"
     },
     {
       "brand": "Peugeot",
@@ -1134,7 +1248,8 @@
       "kwh": 73.0,
       "base": 16.4,
       "peak": 160,
-      "masse": 2250
+      "masse": 2250,
+      "alias": "Peugeot e 5008 73 kWh | Peugeot e5008 73 kWh | Peugeot e500873kWh | Peugeot 5008 73 kWh"
     },
     {
       "brand": "Peugeot",
@@ -1142,7 +1257,8 @@
       "kwh": 96.9,
       "base": 16.0,
       "peak": 160,
-      "masse": 2260
+      "masse": 2260,
+      "alias": "Peugeot e 5008 97 kWh | Peugeot e5008 97 kWh | Peugeot e500897kWh | Peugeot 5008 97 kWh"
     },
     {
       "brand": "Peugeot",
@@ -1150,7 +1266,8 @@
       "kwh": 46.3,
       "base": 18.2,
       "peak": 100,
-      "masse": 1760
+      "masse": 1760,
+      "alias": "Peugeot e Rifter 50 kWh | Peugeot eRifter 50 kWh | Peugeot eRifter50kWh | Peugeot Rifter 50 kWh"
     },
     {
       "brand": "Polestar",
@@ -1158,7 +1275,8 @@
       "kwh": 78.0,
       "base": 15.6,
       "peak": 205,
-      "masse": 2050
+      "masse": 2050,
+      "alias": "Polestar 2LongRange"
     },
     {
       "brand": "Polestar",
@@ -1166,7 +1284,8 @@
       "kwh": 67.0,
       "base": 13.3,
       "peak": 135,
-      "masse": 2070
+      "masse": 2070,
+      "alias": "Polestar 2StandardRange"
     },
     {
       "brand": "Polestar",
@@ -1174,7 +1293,8 @@
       "kwh": 107.0,
       "base": 16.0,
       "peak": 250,
-      "masse": 2580
+      "masse": 2580,
+      "alias": "Polestar 3LongRangeSingleMotor"
     },
     {
       "brand": "Polestar",
@@ -1182,7 +1302,8 @@
       "kwh": 94.0,
       "base": 15.0,
       "peak": 200,
-      "masse": 2230
+      "masse": 2230,
+      "alias": "Polestar 4LongRangeSingleMotor"
     },
     {
       "brand": "Porsche",
@@ -1190,7 +1311,8 @@
       "kwh": 95.0,
       "base": 16.5,
       "peak": 270,
-      "masse": 2400
+      "masse": 2400,
+      "alias": "Porsche Macan 4 electrique | Porsche Macan4electrique"
     },
     {
       "brand": "Porsche",
@@ -1198,7 +1320,8 @@
       "kwh": 97.0,
       "base": 15.6,
       "peak": 320,
-      "masse": 2220
+      "masse": 2220,
+      "alias": "Porsche Taycan2024"
     },
     {
       "brand": "Renault",
@@ -1206,7 +1329,8 @@
       "kwh": 40.0,
       "base": 13.3,
       "peak": 80,
-      "masse": 1420
+      "masse": 1420,
+      "alias": "Renault 4 E Tech 40 kWh | Renault 4 ETech 40 kWh | Renault 4ETech40kWh | R4"
     },
     {
       "brand": "Renault",
@@ -1214,7 +1338,8 @@
       "kwh": 52.0,
       "base": 14.2,
       "peak": 100,
-      "masse": 1460
+      "masse": 1460,
+      "alias": "Renault 4 E Tech 52 kWh | Renault 4 ETech 52 kWh | Renault 4ETech52kWh | R4"
     },
     {
       "brand": "Renault",
@@ -1222,7 +1347,8 @@
       "kwh": 40.0,
       "base": 12.8,
       "peak": 80,
-      "masse": 1350
+      "masse": 1350,
+      "alias": "Renault 5 E Tech 40 kWh | Renault 5 ETech 40 kWh | Renault 5ETech40kWh | R5"
     },
     {
       "brand": "Renault",
@@ -1230,7 +1356,8 @@
       "kwh": 52.0,
       "base": 13.4,
       "peak": 100,
-      "masse": 1450
+      "masse": 1450,
+      "alias": "Renault 5 E Tech 52 kWh | Renault 5 ETech 52 kWh | Renault 5ETech52kWh | R5"
     },
     {
       "brand": "Renault",
@@ -1238,7 +1365,8 @@
       "kwh": 45.0,
       "base": 16.9,
       "peak": 80,
-      "masse": 1950
+      "masse": 1950,
+      "alias": "Renault Kangoo E Tech 45 kWh | Renault Kangoo ETech 45 kWh | Renault KangooETech45kWh"
     },
     {
       "brand": "Renault",
@@ -1246,7 +1374,8 @@
       "kwh": 40.0,
       "base": 13.8,
       "peak": 85,
-      "masse": 1640
+      "masse": 1640,
+      "alias": "Renault Megane E-Tech EV40 | Renault Megane E Tech EV40 | Renault Megane ETech EV40 | Renault MeganeETechEV40"
     },
     {
       "brand": "Renault",
@@ -1254,7 +1383,8 @@
       "kwh": 60.0,
       "base": 14.6,
       "peak": 130,
-      "masse": 1640
+      "masse": 1640,
+      "alias": "Renault Megane E-Tech EV60 | Renault Megane E Tech EV60 | Renault Megane ETech EV60 | Renault MeganeETechEV60"
     },
     {
       "brand": "Renault",
@@ -1262,7 +1392,8 @@
       "kwh": 60.0,
       "base": 14.6,
       "peak": 130,
-      "masse": 1840
+      "masse": 1840,
+      "alias": "Renault Scenic E-Tech 60 kWh | Renault Scenic E Tech 60 kWh | Renault Scenic ETech 60 kWh | Renault ScenicETech60kWh"
     },
     {
       "brand": "Renault",
@@ -1270,7 +1401,8 @@
       "kwh": 87.0,
       "base": 15.5,
       "peak": 150,
-      "masse": 1890
+      "masse": 1890,
+      "alias": "Renault Scenic E-Tech 87 kWh | Renault Scenic E Tech 87 kWh | Renault Scenic ETech 87 kWh | Renault ScenicETech87kWh"
     },
     {
       "brand": "Renault",
@@ -1278,7 +1410,8 @@
       "kwh": 27.5,
       "base": 12.0,
       "peak": 50,
-      "masse": 1170
+      "masse": 1170,
+      "alias": "Renault Twingo E Tech | Renault Twingo ETech | Renault TwingoETech"
     },
     {
       "brand": "Renault",
@@ -1286,7 +1419,8 @@
       "kwh": 52.0,
       "base": 15.1,
       "peak": 46,
-      "masse": 1500
+      "masse": 1500,
+      "alias": "Renault ZoeR13552kWh"
     },
     {
       "brand": "Skoda",
@@ -1294,7 +1428,8 @@
       "kwh": 32.3,
       "base": 12.9,
       "peak": 40,
-      "masse": 1340
+      "masse": 1340,
+      "alias": "Skoda CitigoeiV"
     },
     {
       "brand": "Skoda",
@@ -1302,7 +1437,8 @@
       "kwh": 55.0,
       "base": 14.9,
       "peak": 165,
-      "masse": 1960
+      "masse": 1960,
+      "alias": "Skoda Elroq60"
     },
     {
       "brand": "Skoda",
@@ -1310,7 +1446,8 @@
       "kwh": 77.0,
       "base": 15.4,
       "peak": 175,
-      "masse": 2060
+      "masse": 2060,
+      "alias": "Skoda Elroq85"
     },
     {
       "brand": "Skoda",
@@ -1318,7 +1455,8 @@
       "kwh": 58.0,
       "base": 15.8,
       "peak": 165,
-      "masse": 2020
+      "masse": 2020,
+      "alias": "Skoda Enyaq60"
     },
     {
       "brand": "Skoda",
@@ -1326,7 +1464,8 @@
       "kwh": 77.0,
       "base": 16.0,
       "peak": 175,
-      "masse": 2130
+      "masse": 2130,
+      "alias": "Skoda Enyaq85"
     },
     {
       "brand": "Skoda",
@@ -1334,7 +1473,8 @@
       "kwh": 77.0,
       "base": 15.6,
       "peak": 175,
-      "masse": 2270
+      "masse": 2270,
+      "alias": "Skoda Enyaq85x"
     },
     {
       "brand": "Smart",
@@ -1342,7 +1482,8 @@
       "kwh": 62.0,
       "base": 16.0,
       "peak": 150,
-      "masse": 1820
+      "masse": 1820,
+      "alias": "Smart 1"
     },
     {
       "brand": "Smart",
@@ -1350,7 +1491,8 @@
       "kwh": 62.0,
       "base": 15.5,
       "peak": 150,
-      "masse": 1810
+      "masse": 1810,
+      "alias": "Smart 3"
     },
     {
       "brand": "Smart",
@@ -1358,7 +1500,8 @@
       "kwh": 94.0,
       "base": 16.4,
       "peak": 400,
-      "masse": 2340
+      "masse": 2340,
+      "alias": "Smart 5Pro"
     },
     {
       "brand": "Subaru",
@@ -1374,7 +1517,8 @@
       "kwh": 59.8,
       "base": 13.5,
       "peak": 65,
-      "masse": 1870
+      "masse": 1870,
+      "alias": "Suzuki eVitara61kWh | Suzuki Vitara 61 kWh"
     },
     {
       "brand": "Tesla",
@@ -1382,7 +1526,8 @@
       "kwh": 75.0,
       "base": 13.5,
       "peak": 250,
-      "masse": 1830
+      "masse": 1830,
+      "alias": "Tesla Model3GrandeAut"
     },
     {
       "brand": "Tesla",
@@ -1390,7 +1535,8 @@
       "kwh": 78.1,
       "base": 14.2,
       "peak": 250,
-      "masse": 1910
+      "masse": 1910,
+      "alias": "Tesla Model3Performance2024"
     },
     {
       "brand": "Tesla",
@@ -1398,7 +1544,8 @@
       "kwh": 57.5,
       "base": 12.9,
       "peak": 170,
-      "masse": 1760
+      "masse": 1760,
+      "alias": "Tesla Model3Propulsion"
     },
     {
       "brand": "Tesla",
@@ -1406,7 +1553,8 @@
       "kwh": 95.0,
       "base": 15.6,
       "peak": 250,
-      "masse": 2110
+      "masse": 2110,
+      "alias": "Tesla ModelS"
     },
     {
       "brand": "Tesla",
@@ -1414,7 +1562,8 @@
       "kwh": 95.0,
       "base": 17.8,
       "peak": 250,
-      "masse": 2350
+      "masse": 2350,
+      "alias": "Tesla ModelX"
     },
     {
       "brand": "Tesla",
@@ -1422,7 +1571,8 @@
       "kwh": 75.0,
       "base": 14.4,
       "peak": 250,
-      "masse": 1990
+      "masse": 1990,
+      "alias": "Tesla ModelYGrandeAut"
     },
     {
       "brand": "Tesla",
@@ -1430,7 +1580,8 @@
       "kwh": 78.1,
       "base": 14.7,
       "peak": 250,
-      "masse": 2070
+      "masse": 2070,
+      "alias": "Tesla ModelYPerformance2025"
     },
     {
       "brand": "Tesla",
@@ -1438,7 +1589,8 @@
       "kwh": 57.5,
       "base": 13.8,
       "peak": 170,
-      "masse": 1910
+      "masse": 1910,
+      "alias": "Tesla ModelYPropulsion"
     },
     {
       "brand": "Tesla",
@@ -1446,7 +1598,8 @@
       "kwh": 60.0,
       "base": 13.3,
       "peak": 150,
-      "masse": 2000
+      "masse": 2000,
+      "alias": "Tesla ModelYStandard2025"
     },
     {
       "brand": "Toyota",
@@ -1462,7 +1615,8 @@
       "kwh": 71.0,
       "base": 13.2,
       "peak": 150,
-      "masse": 2010
+      "masse": 2010,
+      "alias": "Toyota bZ4X74kWh2025"
     },
     {
       "brand": "Toyota",
@@ -1470,7 +1624,8 @@
       "kwh": 72.0,
       "base": 13.3,
       "peak": 150,
-      "masse": 1950
+      "masse": 1950,
+      "alias": "Toyota C HR+ 77 kWh | Toyota CHR+ 77 kWh | Toyota CHR77kWh"
     },
     {
       "brand": "Toyota",
@@ -1478,7 +1633,8 @@
       "kwh": 59.8,
       "base": 13.5,
       "peak": 65,
-      "masse": 1870
+      "masse": 1870,
+      "alias": "Toyota UrbanCruiser61kWh"
     },
     {
       "brand": "Volkswagen",
@@ -1486,7 +1642,8 @@
       "kwh": 32.0,
       "base": 14.1,
       "peak": 40,
-      "masse": 1620
+      "masse": 1620,
+      "alias": "Volkswagen e Golf 35,8 kWh | Volkswagen eGolf 35,8 kWh | Volkswagen eGolf358kWh | Volkswagen Golf 35,8 kWh"
     },
     {
       "brand": "Volkswagen",
@@ -1494,7 +1651,8 @@
       "kwh": 32.3,
       "base": 12.9,
       "peak": 40,
-      "masse": 1310
+      "masse": 1310,
+      "alias": "Volkswagen e Up 32 kWh | Volkswagen eUp 32 kWh | Volkswagen eUp32kWh | Volkswagen Up 32 kWh"
     },
     {
       "brand": "Volkswagen",
@@ -1502,7 +1660,7 @@
       "kwh": 77.0,
       "base": 19.5,
       "peak": 170,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID Buzz 77 kWh | Volkswagen IDBuzz77kWh",
       "masse": 2470
     },
     {
@@ -1511,7 +1669,8 @@
       "kwh": 86.0,
       "base": 18.2,
       "peak": 200,
-      "masse": 2470
+      "masse": 2470,
+      "alias": "Volkswagen ID Buzz 86 kWh | Volkswagen IDBuzz86kWh"
     },
     {
       "brand": "Volkswagen",
@@ -1519,7 +1678,8 @@
       "kwh": 79.0,
       "base": 14.5,
       "peak": 185,
-      "masse": 1900
+      "masse": 1900,
+      "alias": "Volkswagen ID 3 GTX 79 kWh | Volkswagen ID3 GTX 79 kWh | Volkswagen ID3GTX79kWh"
     },
     {
       "brand": "Volkswagen",
@@ -1527,7 +1687,7 @@
       "kwh": 58.0,
       "base": 14.9,
       "peak": 120,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 3 Pro 58 kWh | Volkswagen ID3 Pro 58 kWh | Volkswagen ID3Pro58kWh",
       "masse": 1820
     },
     {
@@ -1536,7 +1696,7 @@
       "kwh": 77.0,
       "base": 15.5,
       "peak": 170,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 3 Pro S 77 kWh | Volkswagen ID3 Pro S 77 kWh | Volkswagen ID3ProS77kWh",
       "masse": 1940
     },
     {
@@ -1545,7 +1705,7 @@
       "kwh": 45.0,
       "base": 14.3,
       "peak": 110,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 3 Pure 45 kWh | Volkswagen ID3 Pure 45 kWh | Volkswagen ID3Pure45kWh",
       "masse": 1740
     },
     {
@@ -1554,7 +1714,7 @@
       "kwh": 77.0,
       "base": 17.6,
       "peak": 175,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 4 GTX 77 kWh | Volkswagen ID4 GTX 77 kWh | Volkswagen ID4GTX77kWh",
       "masse": 2290
     },
     {
@@ -1563,7 +1723,7 @@
       "kwh": 77.0,
       "base": 16.5,
       "peak": 130,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 4 Pro 2023 | Volkswagen ID4 Pro 2023 | Volkswagen ID4Pro2023",
       "masse": 2120
     },
     {
@@ -1572,7 +1732,8 @@
       "kwh": 77.0,
       "base": 14.7,
       "peak": 175,
-      "masse": 2120
+      "masse": 2120,
+      "alias": "Volkswagen ID 4 Pro 77 kWh (2024+) | Volkswagen ID4 Pro 77 kWh (2024+) | Volkswagen ID4Pro77kWh2024"
     },
     {
       "brand": "Volkswagen",
@@ -1580,7 +1741,7 @@
       "kwh": 52.0,
       "base": 16.1,
       "peak": 110,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 4 Pure 52 kWh | Volkswagen ID4 Pure 52 kWh | Volkswagen ID4Pure52kWh",
       "masse": 2050
     },
     {
@@ -1589,7 +1750,7 @@
       "kwh": 77.0,
       "base": 17.0,
       "peak": 175,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 5 GTX 77 kWh | Volkswagen ID5 GTX 77 kWh | Volkswagen ID5GTX77kWh",
       "masse": 2300
     },
     {
@@ -1598,7 +1759,7 @@
       "kwh": 77.0,
       "base": 15.9,
       "peak": 135,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 5 Pro | Volkswagen ID5 Pro | Volkswagen ID5Pro",
       "masse": 2140
     },
     {
@@ -1607,7 +1768,7 @@
       "kwh": 77.0,
       "base": 14.7,
       "peak": 175,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 7 Pro 77 kWh | Volkswagen ID7 Pro 77 kWh | Volkswagen ID7Pro77kWh",
       "masse": 2150
     },
     {
@@ -1616,7 +1777,7 @@
       "kwh": 86.0,
       "base": 14.5,
       "peak": 200,
-      "alias": "VW",
+      "alias": "VW | Volkswagen ID 7 Pro S 86 kWh | Volkswagen ID7 Pro S 86 kWh | Volkswagen ID7ProS86kWh",
       "masse": 2220
     },
     {
@@ -1625,7 +1786,8 @@
       "kwh": 77.0,
       "base": 13.8,
       "peak": 175,
-      "masse": 2190
+      "masse": 2190,
+      "alias": "Volkswagen ID 7 Tourer Pro 77 kWh | Volkswagen ID7 Tourer Pro 77 kWh | Volkswagen ID7TourerPro77kWh"
     },
     {
       "brand": "Volvo",
@@ -1633,7 +1795,8 @@
       "kwh": 79.0,
       "base": 15.0,
       "peak": 200,
-      "masse": 2140
+      "masse": 2140,
+      "alias": "Volvo EC40SingleMotorER"
     },
     {
       "brand": "Volvo",
@@ -1641,7 +1804,8 @@
       "kwh": 88.0,
       "base": 13.8,
       "peak": 300,
-      "masse": 2330
+      "masse": 2330,
+      "alias": "Volvo ES90SingleMotor"
     },
     {
       "brand": "Volvo",
@@ -1649,7 +1813,8 @@
       "kwh": 49.0,
       "base": 14.9,
       "peak": 134,
-      "masse": 1850
+      "masse": 1850,
+      "alias": "Volvo EX3051kWh"
     },
     {
       "brand": "Volvo",
@@ -1657,7 +1822,8 @@
       "kwh": 64.0,
       "base": 14.4,
       "peak": 153,
-      "masse": 1850
+      "masse": 1850,
+      "alias": "Volvo EX30ER"
     },
     {
       "brand": "Volvo",
@@ -1665,7 +1831,8 @@
       "kwh": 79.0,
       "base": 16.0,
       "peak": 200,
-      "masse": 2090
+      "masse": 2090,
+      "alias": "Volvo EX40ER"
     },
     {
       "brand": "Volvo",
@@ -1673,7 +1840,8 @@
       "kwh": 104.0,
       "base": 18.2,
       "peak": 250,
-      "masse": 2820
+      "masse": 2820,
+      "alias": "Volvo EX90TwinMotor"
     },
     {
       "brand": "Volvo",
@@ -1681,7 +1849,8 @@
       "kwh": 78.0,
       "base": 16.5,
       "peak": 200,
-      "masse": 2100
+      "masse": 2100,
+      "alias": "Volvo XC40RechargeER"
     },
     {
       "brand": "Xpeng",
@@ -1689,7 +1858,8 @@
       "kwh": 80.0,
       "base": 16.4,
       "peak": 400,
-      "masse": 2100
+      "masse": 2100,
+      "alias": "Xpeng G6AWDPerformance"
     },
     {
       "brand": "Xpeng",
@@ -1697,7 +1867,8 @@
       "kwh": 80.0,
       "base": 15.6,
       "peak": 400,
-      "masse": 2000
+      "masse": 2000,
+      "alias": "Xpeng G6LongRange"
     },
     {
       "brand": "Xpeng",
@@ -1705,7 +1876,8 @@
       "kwh": 66.0,
       "base": 15.4,
       "peak": 382,
-      "masse": 1990
+      "masse": 1990,
+      "alias": "Xpeng G6StandardRange"
     },
     {
       "brand": "Xpeng",
@@ -1713,7 +1885,8 @@
       "kwh": 92.2,
       "base": 19.0,
       "peak": 300,
-      "masse": 2410
+      "masse": 2410,
+      "alias": "Xpeng G9AWDPerformance"
     },
     {
       "brand": "Xpeng",
@@ -1721,7 +1894,8 @@
       "kwh": 92.2,
       "base": 18.4,
       "peak": 300,
-      "masse": 2310
+      "masse": 2310,
+      "alias": "Xpeng G9LongRange"
     },
     {
       "brand": "Xpeng",
@@ -1729,7 +1903,8 @@
       "kwh": 75.0,
       "base": 17.3,
       "peak": 260,
-      "masse": 2260
+      "masse": 2260,
+      "alias": "Xpeng G9StandardRange"
     },
     {
       "brand": "Xpeng",
@@ -1737,7 +1912,8 @@
       "kwh": 73.0,
       "base": 15.6,
       "peak": 400,
-      "masse": 2160
+      "masse": 2160,
+      "alias": "Xpeng P7AWDPerformance"
     },
     {
       "brand": "Xpeng",
@@ -1745,7 +1921,8 @@
       "kwh": 73.0,
       "base": 14.6,
       "peak": 400,
-      "masse": 2060
+      "masse": 2060,
+      "alias": "Xpeng P7LongRange"
     }
   ]
 }

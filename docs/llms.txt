@@ -7,6 +7,7 @@
 - Plusieurs itinéraires par destination, du tout-autoroute au sans péage, avec le prix du temps gagné sur l'autoroute.
 - Calcul hors ligne avec le pack France (1,1 Go à télécharger en Wi-Fi, 2,5 Go une fois installé ; il s'installe tout seul à la première ouverture). Sans le pack, un seul itinéraire est calculé par internet, sans le prix du péage.
 - « Recharger sur place » : les bornes à pied d'un lieu, la batterie récupérée pendant une durée donnée, et si c'est assez pour rentrer.
+- Guidage : Google Maps reçoit tout le trajet avec les arrêts ; Waze guide d'une recharge à la suivante, une étape à la fois (bouton « Partir avec Waze », si Waze est installé).
 - Pause déjeuner : l'arrêt de recharge du midi devient la pause repas.
 - Borne en panne : un appui l'écarte et recalcule le trajet.
 - Consommation réelle : après un trajet, l'utilisateur note la batterie restante et l'appli ajuste ses prévisions pour sa voiture.
